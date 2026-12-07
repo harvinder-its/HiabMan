@@ -42,6 +42,12 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 - Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
 - Map the dataLayer events (call_click, text_click, email_click, form_submit) to GA4 tags in the GTM container GTM-WGP7RRTX. Container loader and event firing are done in code (`src/components/GtmScript.tsx`, `src/components/TrackCta.tsx`, `src/lib/analytics.ts`); only the GA4 destination setup in GTM is left.
 
+## Lead tracking (Google Sheet)
+- `/api/track` (src/app/api/track/route.ts) receives lead actions from `recordLead()` in `src/lib/analytics.ts` and appends them to the shared "HiabMan Leads" Google Sheet via `LEADS_WEBHOOK_URL` (a Google Apps Script Web App). Setup: `docs/leads-sheet-setup.md`.
+- Recorded events: `call_click`, `text_click` (delegated CTA listener in `src/components/TrackCta.tsx`), `form_submit` and `form_fallback` (`src/components/QuoteForm.tsx`).
+- The tracker is fire-and-forget: if `LEADS_WEBHOOK_URL` is unset or the webhook fails, the site keeps working and the failure is logged server-side only.
+- `QUOTE_CC_EMAIL` (Vercel env var) CCs every quote lead email to the developer's inbox, so leads are visible to the client and The Hawk Tech.
+
 ## Analytics
 - Google Tag Manager container: `GTM-WGP7RRTX` (loader in `src/components/GtmScript.tsx`).
 - Events pushed to `dataLayer` via `src/lib/analytics.ts` `track()`:

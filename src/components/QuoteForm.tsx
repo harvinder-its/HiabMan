@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { track } from "@/lib/analytics";
+import { recordLead, track } from "@/lib/analytics";
 import { jobTypes, site } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -31,6 +31,16 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       setMessage("Thanks! Your quote request has been sent. We'll be in touch shortly.");
       form.reset();
       track("form_submit", { method: "online", page: pathname });
+      recordLead({
+        event: "form_submit",
+        page: pathname,
+        name: data.name,
+        phone: data.phone,
+        email: data.email,
+        jobType: data.jobType,
+        location: data.location,
+        details: data.details,
+      });
     } catch {
       // Never lose the lead: hand the visitor a pre-filled text or email with their details.
       const summary = [
@@ -49,6 +59,16 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       });
       setStatus("error");
       setMessage("Your request didn't go through online. Send the same details by text or email instead, it only takes a tap.");
+      recordLead({
+        event: "form_fallback",
+        page: pathname,
+        name: data.name,
+        phone: data.phone,
+        email: data.email,
+        jobType: data.jobType,
+        location: data.location,
+        details: data.details,
+      });
     }
   }
 

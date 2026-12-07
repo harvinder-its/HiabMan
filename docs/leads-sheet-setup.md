@@ -1,0 +1,79 @@
+# HiabMan Leads sheet: one-time setup
+
+The site posts every real lead action (Call now click, Text click, quote form submit, form fallback) to `/api/track`, which appends a row to the shared "HiabMan Leads" Google Sheet. The sheet doubles as the Excel file: File > Download > Microsoft Excel (.xlsx), or share it and work in Google Sheets directly.
+
+Setup takes about 10 minutes. Once `LEADS_WEBHOOK_URL` is in Vercel, every lead is recorded automatically.
+
+## 1. Create the sheet
+
+1. In a Google account (client or ours), open https://sheets.new
+2. Name it `HiabMan Leads`
+3. Keep one sheet, name it `Leads` (any name works; the appends below go to the first sheet)
+
+Columns will be created automatically on the first row.
+
+## 2. Add the Apps Script
+
+In the sheet: Extensions > Apps Script, paste this, then Save:
+
+```javascript
+function postLeads(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
+  var b = JSON.parse(e.postData.contents);
+  var headers = ["Time (NZT)", "Event", "Page", "CTA", "Name", "Phone", "Email", "Job type", "Suburb", "Details"];
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(headers);
+  }
+  sheet.appendRow([
+    new Date().toLocaleString("en-NZ", { timeZone: "Pacific/Auckland" }),
+    b.event || "",
+    b.page || "",
+    b.label || "",
+    b.name || "",
+    b.phone || "",
+    b.email || "",
+    b.jobType || "",
+    b.location || "",
+    b.details || "",
+  ]);
+  return ContentService.createTextOutput("ok").setMimeType(ContentService.MimeType.JSON);
+}
+
+function doGet() {
+  return ContentService.createTextOutput("HiabMan lead tracker is armed").setMimeType(ContentService.MimeType.PLAIN);
+}
+```
+
+Then:
+
+1. Runtime > Scroll to top: Project settings
+2. **Execute as:** Me
+3. **Time zone:** New Zealand
+4. Save
+
+## 3. Deploy the Web App
+
+Still in Apps Script:
+
+1. Deploy > New deployment > Web app
+2. Execute as: **Me**
+3. Who has access: **Anyone** (it only accepts POST with a random URL, so anyone can read it but only the site knows the URL)
+4. Deploy, copy the Web app URL (ends in `/exec`)
+
+## 4. Point Vercel at the Web App
+
+1. Vercel dashboard > hiabman > Settings > Environment Variables
+2. Add `LEADS_WEBHOOK_URL` = the `/exec` URL (All environments)
+3. Add `QUOTE_CC_EMAIL` = your email, so every quote lead lands in your inbox too (All environments)
+4. Redeploy. Quick check: open the Web app URL in a browser tab, it should say "HiabMan lead tracker is armed". Then tap "Call now" on the live site; within a minute a new row appears at the top of the sheet.
+
+## What gets recorded
+
+| Event | Meaning |
+|---|---|
+| `call_click` | Visitor tapped a Call button (header, sticky bar, footer, form fallback) |
+| `text_click` | Visitor tapped a Text button |
+| `form_submit` | Quote form submitted successfully (name, phone, email, job, suburb, details, page) |
+| `form_fallback` | Form failed, visitor handed a pre-filled text/email (same fields, so no lead is lost) |
+
+The sheet is live: rows land as they happen. To work offline, File > Download > .xlsx.

@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { track } from "@/lib/analytics";
+import { recordLead, track } from "@/lib/analytics";
 
 /**
  * Fires a dataLayer event when a visitor taps a call, text or email link.
@@ -23,7 +23,11 @@ export default function TrackCta() {
       const href = el.getAttribute("href") ?? "";
       for (const [prefix, eventName] of CTA_PREFIXES) {
         if (href.toLowerCase().startsWith(prefix)) {
-          track(eventName, { label: el.className || "cta" });
+          const label = el.className || "cta";
+          track(eventName, { label });
+          if (eventName === "call_click" || eventName === "text_click") {
+            recordLead({ event: eventName, label });
+          }
           return;
         }
       }

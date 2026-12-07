@@ -78,6 +78,7 @@ ${email ? "" : '<p style="color:#56616b;margin:0 0 14px">No email given, so call
 
   const env = process.env;
   const to = env.QUOTE_TO_EMAIL || "info@hiabman.co.nz";
+  const cc = env.QUOTE_CC_EMAIL ? [env.QUOTE_CC_EMAIL] : undefined;
 
   // 1) Hostinger Mail API (token scoped to the info@ mailbox, no mailbox password needed)
   if (env.HOSTINGER_MAIL_TOKEN && env.HOSTINGER_MAILBOX_ID) {
@@ -87,7 +88,7 @@ ${email ? "" : '<p style="color:#56616b;margin:0 0 14px">No email given, so call
         {
           method: "POST",
           headers: { Authorization: `Bearer ${env.HOSTINGER_MAIL_TOKEN}`, "Content-Type": "application/json" },
-          body: JSON.stringify({ to: [to], displayName: `${name} via HiabMan Website`.slice(0, 120), subject, text, html }),
+          body: JSON.stringify({ to: [to], ...(cc && { cc }), displayName: `${name} via HiabMan Website`.slice(0, 120), subject, text, html }),
         },
       );
       if (res.ok) return Response.json({ ok: true });
@@ -117,6 +118,7 @@ ${email ? "" : '<p style="color:#56616b;margin:0 0 14px">No email given, so call
     await transporter.sendMail({
       from: `"HiabMan Website" <${QUOTE_FROM_EMAIL || SMTP_USER}>`,
       to,
+      ...(cc && { cc }),
       replyTo: email || undefined,
       subject,
       text,
