@@ -16,6 +16,7 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 - One H1 per page, logical H2/H3 order.
 - Titles 60 characters max, meta descriptions 155 max, all unique. Check with a quick crawl after edits.
 - Canonicals and sitemap use https://hiabman.co.nz (no www). `www` redirects to the apex in `next.config.ts`.
+- `llms.txt` (src/app/llms.txt/route.ts) is generated from the same data files as the pages. robots.ts explicitly allows the major AI crawlers; keep both.
 - JSON-LD helpers are in `src/lib/schema.ts` (MovingCompany/LocalBusiness, Service, FAQPage, BreadcrumbList, BlogPosting). Keep schema matching visible content.
 - Home page targets "HIAB truck hire Auckland". The HIAB truck hire service page targets "crane truck hire with operator" so the two don't compete.
 - Old WordPress URLs are redirected in `next.config.ts`. Don't remove those redirects.
