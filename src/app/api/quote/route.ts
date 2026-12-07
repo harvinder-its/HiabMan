@@ -13,23 +13,6 @@ const clean = (v: unknown, max = 2000) =>
 const escapeHtml = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
-// TEMPORARY config check: never reveals the password itself.
-export async function GET(request: Request) {
-  if (new URL(request.url).searchParams.get("check") !== "smtp-7f3k") return new Response(null, { status: 404 });
-  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, QUOTE_TO_EMAIL, QUOTE_FROM_EMAIL } = process.env;
-  const p = SMTP_PASS ?? "";
-  return Response.json({
-    host: JSON.stringify(SMTP_HOST),
-    port: JSON.stringify(SMTP_PORT),
-    user: JSON.stringify(SMTP_USER),
-    to: JSON.stringify(QUOTE_TO_EMAIL),
-    from: JSON.stringify(QUOTE_FROM_EMAIL),
-    passLength: p.length,
-    passHasOuterSpace: p !== p.trim(),
-    passHasQuotes: /^["']|["']$/.test(p),
-  });
-}
-
 export async function POST(request: Request) {
   let body: Body;
   try {
