@@ -77,6 +77,11 @@ export async function POST(request: Request) {
     return Response.json({ ok: true });
   } catch (err) {
     console.error("Quote form: send failed", err);
-    return Response.json({ error: "Could not send" }, { status: 500 });
+    // Coarse, non-secret reason code so a failed send can be diagnosed without server logs.
+    const e = err as { code?: string; responseCode?: number };
+    return Response.json(
+      { error: "Could not send", reason: [e.code, e.responseCode].filter(Boolean).join(" ") || "unknown" },
+      { status: 500 },
+    );
   }
 }
