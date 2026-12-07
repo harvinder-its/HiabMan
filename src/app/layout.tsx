@@ -9,6 +9,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { Phone } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
+import QuoteLink from "@/components/QuoteLink";
 import { areas } from "@/lib/areas";
 import { businessLd } from "@/lib/schema";
 import { services } from "@/lib/services";
@@ -43,9 +44,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
         <main id="content">{children}</main>
         <Footer />
-        <a href={site.phoneHref} className="mobile-call">
-          <Phone size={20} /> Call {site.phoneDisplay}
-        </a>
+        <div className="mobile-call">
+          <a href={site.phoneHref} className="mc-call">
+            <Phone size={18} /> Call now
+          </a>
+          <QuoteLink className="mc-quote">Get a quote</QuoteLink>
+        </div>
       </body>
     </html>
   );

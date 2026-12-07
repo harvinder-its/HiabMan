@@ -1822,3 +1822,48 @@ p {
     font-size: 15px;
   }
 }
+
+/* Quote form fallback (keeps the lead when online sending fails) */
+.form-msg p {
+  margin: 0;
+}
+.form-fallback {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+.form-fallback .btn {
+  min-height: 44px;
+  font-size: 16px;
+}
+
+/* Mobile action bar: two clear actions */
+@media (max-width: 640px) {
+  .mobile-call {
+    background: var(--white) !important;
+    padding: 6px;
+    gap: 6px !important;
+    border: 1px solid var(--line);
+    border-radius: 12px !important;
+  }
+  .mobile-call a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    border-radius: var(--radius-s);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .mc-call {
+    background: var(--ink);
+    color: var(--white);
+  }
+  .mc-quote {
+    background: var(--red);
+    color: var(--white);
+  }
+}

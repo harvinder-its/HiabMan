@@ -10,12 +10,14 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
   const pathname = usePathname();
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
+  const [fallback, setFallback] = useState<{ sms: string; mail: string } | null>(null);
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
-    const data = Object.fromEntries(new FormData(form).entries());
+    const data = Object.fromEntries(new FormData(form).entries()) as Record<string, string>;
     setStatus("sending");
+    setFallback(null);
     try {
       const res = await fetch("/api/quote", {
         method: "POST",
@@ -28,8 +30,23 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       setMessage("Thanks! Your quote request has been sent. We'll be in touch shortly.");
       form.reset();
     } catch {
+      // Never lose the lead: hand the visitor a pre-filled text or email with their details.
+      const summary = [
+        `Quote request from ${data.name || "website"}`,
+        data.phone && `Phone: ${data.phone}`,
+        data.jobType && `Job: ${data.jobType}`,
+        data.location && `Suburb: ${data.location}`,
+        data.details && `Details: ${data.details}`,
+      ]
+        .filter(Boolean)
+        .join("\n");
+      const body = encodeURIComponent(summary);
+      setFallback({
+        sms: `${site.smsHref}?&body=${body}`,
+        mail: `mailto:${site.email}?subject=${encodeURIComponent("HIAB quote request")}&body=${body}`,
+      });
       setStatus("error");
-      setMessage(`Sorry, we couldn't send your request. Please call or text us on ${site.phoneDisplay}.`);
+      setMessage("Your request didn't go through online. Send the same details by text or email instead, it only takes a tap.");
     }
   }
 
@@ -75,25 +92,37 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       </label>
       <label>
         <span>
-          About the job <em>*</em>
+          About the job
         </span>
         <textarea
           name="details"
           rows={4}
-          required
-          placeholder="Describe what needs lifting, approximate weight, access situation, preferred date…"
+          placeholder="What needs lifting, rough weight, access, preferred date. A rough idea is fine."
         />
       </label>
       <input type="hidden" name="page" value={pathname} />
       {/* Honeypot field for bots */}
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hp" aria-hidden="true" />
       <button type="submit" className="btn btn-red btn-block" disabled={status === "sending"}>
-        {status === "sending" ? "Sending…" : "Send request"}
+        {status === "sending" ? "Sending…" : "Send quote request"}
       </button>
       {message && (
-        <p className={`form-msg ${status === "sent" ? "ok" : "err"}`} role="status">
-          {message}
-        </p>
+        <div className={`form-msg ${status === "sent" ? "ok" : "err"}`} role="status">
+          <p>{message}</p>
+          {fallback && (
+            <div className="form-fallback">
+              <a href={fallback.sms} className="btn btn-red">
+                Text these details
+              </a>
+              <a href={fallback.mail} className="btn btn-outline">
+                Email instead
+              </a>
+              <a href={site.phoneHref} className="btn btn-outline">
+                Call {site.phoneDisplay}
+              </a>
+            </div>
+          )}
+        </div>
       )}
     </form>
   );

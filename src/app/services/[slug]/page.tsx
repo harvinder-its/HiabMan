@@ -95,7 +95,7 @@ export default async function ServicePage({ params }: Props) {
                 <Phone size={18} /> {site.phoneDisplay}
               </a>
               <Link href="#quote" className="btn btn-outline btn-block">
-                Request a quote online
+                Get a free quote
               </Link>
             </div>
             <div className="side-box">

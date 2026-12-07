@@ -32,7 +32,7 @@ export async function POST(request: Request) {
   const page = clean(body.page, 200);
   const details = String(body.details ?? "").trim().slice(0, 3000);
 
-  if (!name || !phone || !jobType || !location || !details) {
+  if (!name || !phone || !jobType || !location) {
     return Response.json({ error: "Please fill in all required fields." }, { status: 400 });
   }
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
@@ -59,7 +59,7 @@ export async function POST(request: Request) {
     ["Email", email || "Not given"],
     ["Job type", jobType],
     ["Location / suburb", location],
-    ["Job details", details],
+    ["Job details", details || "Not given"],
     ["Sent from page", page || "/"],
   ];
 

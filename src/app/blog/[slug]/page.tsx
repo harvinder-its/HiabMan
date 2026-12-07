@@ -158,7 +158,7 @@ export default async function PostPage({ params }: Props) {
                 <Phone size={18} /> {site.phoneDisplay}
               </a>
               <Link href="#quote" className="btn btn-outline btn-block">
-                Request a quote online
+                Get a free quote
               </Link>
             </div>
             {service && (

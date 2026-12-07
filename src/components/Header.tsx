@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
+import QuoteLink from "@/components/QuoteLink";
 import { navLinks, site } from "@/lib/site";
 
 type MenuItem = { href: string; label: string };
@@ -82,9 +83,7 @@ export default function Header({ services, areas }: { services: MenuItem[]; area
           <a href={site.phoneHref} className="header-phone">
             {site.phoneDisplay}
           </a>
-          <Link href="/contact#quote" className="btn btn-red nav-cta">
-            Get a quote
-          </Link>
+          <QuoteLink className="btn btn-red nav-cta">Get a quote</QuoteLink>
         </nav>
         <button
           className="menu-toggle"
