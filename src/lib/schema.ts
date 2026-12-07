@@ -118,3 +118,41 @@ export function serviceLd(s: Service, opts?: { areaName?: string; path?: string 
       : { "@type": "City", name: "Auckland", address: { "@type": "PostalAddress", addressCountry: "NZ" } },
   };
 }
+
+export function blogPostingLd(p: {
+  slug: string;
+  title: string;
+  metaDescription: string;
+  date: string;
+  updated?: string;
+  image: string;
+  keyword: string;
+  categoryName?: string;
+  wordCount: number;
+}) {
+  const url = abs(`/blog/${p.slug}`);
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    mainEntityOfPage: { "@type": "WebPage", "@id": url },
+    url,
+    headline: p.title,
+    description: p.metaDescription,
+    image: { "@type": "ImageObject", url: abs(p.image), width: 1200, height: 630 },
+    datePublished: `${p.date}T09:00:00+13:00`,
+    dateModified: `${p.updated ?? p.date}T09:00:00+13:00`,
+    author: { "@type": "Organization", name: "HiabMan", url: site.url },
+    publisher: {
+      "@type": "Organization",
+      "@id": BUSINESS_ID,
+      name: "HiabMan",
+      logo: { "@type": "ImageObject", url: abs("/images/hiabman-logo.webp") },
+    },
+    articleSection: p.categoryName,
+    keywords: p.keyword,
+    wordCount: p.wordCount,
+    inLanguage: "en-NZ",
+    isPartOf: { "@type": "Blog", "@id": `${site.url}/blog#blog` },
+  };
+}

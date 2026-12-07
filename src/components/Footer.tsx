@@ -61,6 +61,9 @@ export default function Footer() {
               <Link href="/faq">HIAB Hire FAQ</Link>
             </li>
             <li>
+              <Link href="/blog">Blog &amp; Guides</Link>
+            </li>
+            <li>
               <Link href="/contact">Contact &amp; Quote</Link>
             </li>
             <li>

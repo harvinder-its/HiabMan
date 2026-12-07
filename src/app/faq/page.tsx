@@ -37,7 +37,9 @@ export default function FaqPage() {
           ))}
           <div className="faq-group prose">
             <h2>Questions about a specific service</h2>
-            <p>Each service page has its own FAQ:</p>
+            <p>
+              Each service page has its own FAQ, and our <Link href="/blog">blog</Link> has detailed guides:
+            </p>
             <ul>
               {services.map((s) => (
                 <li key={s.slug}>

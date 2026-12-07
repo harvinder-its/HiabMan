@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { areas } from "@/lib/areas";
+import { categories, posts } from "@/lib/blog";
 import { abs } from "@/lib/schema";
 import { services } from "@/lib/services";
 
@@ -18,6 +19,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...services.map((s) => page(`/services/${s.slug}`, 0.9, [s.image.src])),
     page("/areas", 0.8),
     ...areas.map((a) => page(`/areas/${a.slug}`, 0.7)),
+    page("/blog", 0.7),
+    ...categories.map((c) => page(`/blog/category/${c.slug}`, 0.5)),
+    ...posts.map((p) => ({
+      url: abs(`/blog/${p.slug}`),
+      lastModified: new Date(`${p.updated ?? p.date}T09:00:00+13:00`),
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+      images: [abs(p.image)],
+    })),
     page("/about", 0.6),
     page("/faq", 0.6),
     page("/contact", 0.7),

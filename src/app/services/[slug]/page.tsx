@@ -1,7 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BlogGrid } from "@/components/BlogCard";
 import { AreaLinks, ServiceCards } from "@/components/Cards";
+import { postsForService } from "@/lib/blog";
 import FaqList from "@/components/FaqList";
 import { CircleArrowDown, Phone } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
@@ -155,6 +157,18 @@ export default async function ServicePage({ params }: Props) {
           </p>
         </div>
       </section>
+
+      {postsForService(s.slug).length > 0 && (
+        <section className="section">
+          <div className="container">
+            <div className="section-head center">
+              <p className="eyebrow">Guides</p>
+              <h2>Helpful guides</h2>
+            </div>
+            <BlogGrid posts={postsForService(s.slug).slice(0, 3)} headingLevel="h3" />
+          </div>
+        </section>
+      )}
 
       {related.length > 0 && (
         <section className="section soft">

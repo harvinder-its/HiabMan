@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
+import { BlogGrid } from "@/components/BlogCard";
 import { AreaLinks, ServiceCards } from "@/components/Cards";
+import { posts } from "@/lib/blog";
 import FaqList from "@/components/FaqList";
 import { CircleArrowDown, Clock, Phone, ThumbsUp } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
@@ -224,6 +226,20 @@ export default function Home() {
               <Image src={g.src} alt={g.alt} fill sizes="(max-width: 900px) 100vw, 25vw" />
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="section soft">
+        <div className="container">
+          <div className="section-head center">
+            <p className="eyebrow">From the Blog</p>
+            <h2>HIAB Guides and Tips</h2>
+            <p className="section-sub">
+              Practical advice for moving spa pools, sleepouts, containers and building materials.{" "}
+              <Link href="/blog">See all articles</Link>.
+            </p>
+          </div>
+          <BlogGrid posts={posts.slice(0, 3)} headingLevel="h3" />
         </div>
       </section>
 
