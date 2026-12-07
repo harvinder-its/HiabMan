@@ -1,0 +1,43 @@
+@AGENTS.md
+
+# HiabMan website: notes for Claude
+
+Live site: https://hiabman.co.nz (Vercel, auto-deploys from `main`). Preview: https://hiabman.vercel.app (noindex on purpose).
+Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maintained by The Hawk Tech.
+
+## Rules that always apply
+- Never use em dashes in any copy, titles, alt text or schema.
+- Copy is conversational, plain and human. Sentence case for headings and buttons. No ALL-CAPS labels, no "→" arrows in links, no "A · B · C" middle-dot strings.
+- Pushing to `main` deploys to the live site. Do larger changes on a branch, check the Vercel preview, then merge.
+- Never commit secrets. Email credentials live only in Vercel environment variables (see `.env.example` for names).
+- Images: WebP, light, SEO-friendly file names in `public/images/`.
+
+## SEO rules (keep these when editing)
+- One H1 per page, logical H2/H3 order.
+- Titles 60 characters max, meta descriptions 155 max, all unique. Check with a quick crawl after edits.
+- Canonicals and sitemap use https://hiabman.co.nz (no www). `www` redirects to the apex in `next.config.ts`.
+- JSON-LD helpers are in `src/lib/schema.ts` (MovingCompany/LocalBusiness, Service, FAQPage, BreadcrumbList, BlogPosting). Keep schema matching visible content.
+- Home page targets "HIAB truck hire Auckland". The HIAB truck hire service page targets "crane truck hire with operator" so the two don't compete.
+- Old WordPress URLs are redirected in `next.config.ts`. Don't remove those redirects.
+
+## Where content lives
+- Services: `src/lib/services.ts` (8 services). Areas: `src/lib/areas.ts` (19 suburbs, each with unique access notes, tip and FAQs). FAQs: `src/lib/faqs.ts`.
+- Blog: categories in `src/lib/blog.ts`, posts in `src/lib/posts/posts-1.ts` and `posts-2.ts` (markdown rendered by `src/lib/markdown.ts`). Banner images in `public/images/blog/`.
+- Business details (phone, email, links, reviews): `src/lib/site.ts`.
+
+## Design system
+- Fonts: Barlow (body) and Barlow Semi Condensed (headings) via @fontsource.
+- Colours in `src/app/globals.css`: paper #f4f5f6, ink #1c232b, steel #56616b, line #dde1e5. Brand red #d90f0f is for primary buttons and small marks only. Keep red sparing.
+- Clean and minimal: hairline rows instead of card grids, one hero load animation, prefers-reduced-motion respected.
+
+## Quote form and email
+- Form: `src/components/QuoteForm.tsx`, API: `src/app/api/quote/route.ts`.
+- Sends through the Hostinger Mail API using `HOSTINGER_MAIL_TOKEN` and `HOSTINGER_MAILBOX_ID` (token is scoped to info@hiabman.co.nz only). SMTP is a fallback only.
+- The Mail API cannot set Reply-To, so the lead email has a "Reply to [customer]" button plus Call and Text buttons.
+- If sending fails, the form shows "Text these details / Email instead / Call" buttons pre-filled with the visitor's details, so no lead is lost.
+- Do not change the info@ mailbox password: the client uses it on their own devices.
+
+## Open items
+- Submit https://hiabman.co.nz/sitemap.xml in Google Search Console.
+- Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
+- No analytics yet: add GA4 call, text and form tracking once the client's Measurement ID is available.
