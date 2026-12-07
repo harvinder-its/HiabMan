@@ -66,7 +66,7 @@ export default async function AreaPage({ params }: Props) {
         ]}
       />
       <PageHero
-        eyebrow={`${a.region} · HIAB Truck Hire`}
+        eyebrow={`HIAB truck hire in ${a.region}`}
         title={`HIAB Truck Hire ${loc}`}
         intro={a.intro}
         image={{

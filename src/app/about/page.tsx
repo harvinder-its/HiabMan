@@ -81,7 +81,7 @@ export default function AboutPage() {
 
       <section className="section soft">
         <div className="container">
-          <div className="section-head center">
+          <div className="section-head">
             <h2>What we can do for you</h2>
             <p className="section-sub">
               See all our <Link href="/services">HIAB services</Link> or check the <Link href="/areas">areas we cover</Link>.

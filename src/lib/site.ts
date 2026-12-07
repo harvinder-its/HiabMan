@@ -7,7 +7,7 @@ export const site = {
   smsHref: "sms:+64220334410",
   email: "info@hiabman.co.nz",
   serviceArea: "Auckland Wide",
-  availability: "7 Days · Same Day Available",
+  availability: "7 days, same day available",
   facebook: "https://www.facebook.com/hiabman.co.nz",
   instagram: "https://www.instagram.com/hiabman.co.nz/",
   googleProfile: "https://www.google.com/maps?cid=8395208797254809960",
@@ -35,22 +35,22 @@ export const heroStats = [
 export const services = [
   {
     icon: "layers",
-    title: "Lift & Place",
+    title: "Lift and place",
     text: "Precise crane lifting and placement of heavy items like spas, sheds, containers and machinery, exactly where you need them.",
   },
   {
     icon: "truck",
-    title: "Transport & Deliver",
+    title: "Transport and deliver",
     text: "We pick up and deliver your goods with our HIAB truck, unloading directly to the exact spot on your property. No separate crane needed.",
   },
   {
     icon: "home",
-    title: "Residential Jobs",
+    title: "Residential jobs",
     text: "Tight sections, fences, steep driveways, no problem. We specialise in residential access challenges that bigger trucks simply can't manage.",
   },
   {
     icon: "truck",
-    title: "Construction Support",
+    title: "Construction support",
     text: "Steel beams, trusses, panels, formwork and building materials. We work alongside construction crews to keep your project on schedule.",
   },
 ] as const;
@@ -76,38 +76,38 @@ export const liftItems = [
 
 export const reasons = [
   {
-    title: "Certified & Insured",
+    title: "Certified and insured",
     text: "Fully certificated HIAB operator, fully insured for your peace of mind on every job.",
   },
   {
-    title: "Competitive Hourly Rates",
+    title: "Fair hourly rates",
     text: "Transparent pricing with no hidden fees. We provide upfront quotes before work begins.",
   },
   {
-    title: "Flexible Scheduling",
+    title: "Flexible scheduling",
     text: "We work around your timeline. Often available same-day or next-day for urgent jobs.",
   },
   {
-    title: "Tight Access Specialist",
+    title: "Tight access specialist",
     text: "Small enough to reach where the big operators can't. Driveways, narrow sections, urban sites.",
   },
 ];
 
 export const steps = [
   {
-    title: "Get in Touch",
+    title: "Get in touch",
     text: "Call, text or fill in the contact form with details about your job: what needs lifting, where, and when.",
   },
   {
-    title: "Free Quote",
+    title: "Free quote",
     text: "We assess your job and give you a clear, upfront quote with no hidden extras. You approve it before we start.",
   },
   {
-    title: "We Show Up",
+    title: "We show up",
     text: "Our HIAB truck arrives on time, fully equipped. We assess site conditions and set up safely.",
   },
   {
-    title: "Job Done",
+    title: "Job done",
     text: "We lift, place or deliver your goods exactly where you need them. Clean, professional, on time.",
   },
 ];
@@ -118,7 +118,7 @@ export const testimonials = [
     quote:
       "Thanks for all your hard work and delivering our spa pool on the desired spot without any hassle. Excellent communication beforehand. Very reasonable price. Highly recommend.",
     name: "Jaskaran Singh",
-    role: "Google review · Spa pool delivery",
+    role: "Spa pool delivery",
   },
   {
     quote: "Excellent service.",
@@ -143,8 +143,8 @@ export const gallery = [
 ];
 
 export const jobTypes = [
-  "Lift & Place (On-site)",
-  "Transport & Deliver",
+  "Lift and place (On-site)",
+  "Transport and deliver",
   "Construction Site Work",
   "Residential Lift",
   "Other / Not Sure",

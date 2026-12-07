@@ -35,28 +35,28 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
 
   return (
     <form className="quote-form" onSubmit={onSubmit} noValidate={false}>
-      <p className="form-title">Quick Quote Request</p>
+      <p className="form-title">Request a quote</p>
       <div className="form-row">
         <label>
           <span>
-            Your Name <em>*</em>
+            Your name <em>*</em>
           </span>
-          <input name="name" type="text" placeholder="Your Name" required autoComplete="name" />
+          <input name="name" type="text" placeholder="Your name" required autoComplete="name" />
         </label>
         <label>
           <span>
-            Phone Number <em>*</em>
+            Phone number <em>*</em>
           </span>
-          <input name="phone" type="tel" placeholder="Phone Number" required autoComplete="tel" />
+          <input name="phone" type="tel" placeholder="Phone number" required autoComplete="tel" />
         </label>
       </div>
       <label>
-        <span>Email Address</span>
-        <input name="email" type="email" placeholder="Email Address" autoComplete="email" />
+        <span>Email address</span>
+        <input name="email" type="email" placeholder="you@example.com" autoComplete="email" />
       </label>
       <label>
         <span>
-          Job Type <em>*</em>
+          Job type <em>*</em>
         </span>
         <select name="jobType" required defaultValue="">
           <option value="" disabled>
@@ -69,13 +69,13 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       </label>
       <label>
         <span>
-          Location / Suburb <em>*</em>
+          Suburb <em>*</em>
         </span>
-        <input name="location" type="text" placeholder="Location / Suburb" required defaultValue={defaultLocation} />
+        <input name="location" type="text" placeholder="e.g. Takapuna" required defaultValue={defaultLocation} />
       </label>
       <label>
         <span>
-          Tell Us About Your Job <em>*</em>
+          About the job <em>*</em>
         </span>
         <textarea
           name="details"
@@ -88,7 +88,7 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       {/* Honeypot field for bots */}
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hp" aria-hidden="true" />
       <button type="submit" className="btn btn-red btn-block" disabled={status === "sending"}>
-        {status === "sending" ? "Sending…" : "Send Quote Request"}
+        {status === "sending" ? "Sending…" : "Send request"}
       </button>
       {message && (
         <p className={`form-msg ${status === "sent" ? "ok" : "err"}`} role="status">

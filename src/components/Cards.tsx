@@ -1,29 +1,31 @@
 import Image from "next/image";
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import type { Area } from "@/lib/areas";
 import type { Service } from "@/lib/services";
 
+/** Services as hairline rows: scannable, quiet, no card kit. */
 export function ServiceCards({ items, suffix }: { items: Service[]; suffix?: string }) {
   return (
-    <div className="svc-grid">
+    <ul className="svc-list">
       {items.map((s) => (
-        <Link key={s.slug} href={`/services/${s.slug}`} className="svc-card">
-          <div className="svc-img">
-            <Image src={s.image.src} alt={s.image.alt} fill sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 25vw" />
-          </div>
-          <div className="svc-body">
-            <h3>
-              {s.name}
-              {suffix ? ` ${suffix}` : ""}
-            </h3>
-            <p>{s.cardText}</p>
-            <span className="svc-more" aria-hidden="true">
-              Learn more →
+        <li key={s.slug} className="svc-row">
+          <Link href={`/services/${s.slug}`}>
+            <span className="svc-thumb">
+              <Image src={s.image.src} alt={s.image.alt} fill sizes="88px" />
             </span>
-          </div>
-        </Link>
+            <span>
+              <h3>
+                {s.name}
+                {suffix ? ` ${suffix}` : ""}
+              </h3>
+              <p>{s.cardText}</p>
+            </span>
+            <ChevronRight className="chev" size={22} aria-hidden="true" />
+          </Link>
+        </li>
       ))}
-    </div>
+    </ul>
   );
 }
 
@@ -32,7 +34,7 @@ export function AreaLinks({ items }: { items: Area[] }) {
     <ul className="area-links">
       {items.map((a) => (
         <li key={a.slug}>
-          <Link href={`/areas/${a.slug}`}>HIAB Hire {a.name}</Link>
+          <Link href={`/areas/${a.slug}`}>HIAB hire {a.name}</Link>
         </li>
       ))}
     </ul>

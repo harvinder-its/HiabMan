@@ -14,16 +14,14 @@ export function BlogCard({ post, headingLevel = "h2" }: { post: Post; headingLev
         <p className="blog-meta">
           {cat && <Link href={`/blog/category/${cat.slug}`}>{cat.name}</Link>}
           <span>
-            <time dateTime={post.date}>{formatDate(post.date)}</time> · {readMinutes(post)} min read
+            <time dateTime={post.date}>{formatDate(post.date)}</time>
           </span>
+          <span>{readMinutes(post)} min read</span>
         </p>
         <H>
           <Link href={`/blog/${post.slug}`}>{post.title}</Link>
         </H>
         <p>{post.excerpt}</p>
-        <span className="svc-more" aria-hidden="true">
-          Read article →
-        </span>
       </div>
     </article>
   );

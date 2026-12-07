@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { navLinks } from "@/lib/site";
+import { navLinks, site } from "@/lib/site";
 
 type MenuItem = { href: string; label: string };
 
@@ -28,7 +28,7 @@ export default function Header({ services, areas }: { services: MenuItem[]; area
       </a>
       <div className="container header-inner">
         <Link href="/" className="header-logo" aria-label="HiabMan home">
-          <Image src="/images/hiabman-logo-white.webp" alt="HiabMan HIAB truck hire logo" width={100} height={117} loading="eager" />
+          <Image src="/images/hiabman-logo-dark.webp" alt="HiabMan HIAB truck hire logo" width={92} height={107} loading="eager" />
         </Link>
         <nav
           className={`main-nav${open ? " is-open" : ""}`}
@@ -73,14 +73,17 @@ export default function Header({ services, areas }: { services: MenuItem[]; area
                     </Link>
                   ))}
                   <Link href={m.all.href} className="sub-all">
-                    {m.all.label} →
+                    {m.all.label}
                   </Link>
                 </div>
               </div>
             );
           })}
-          <Link href="/contact#quote" className="btn btn-white nav-cta">
-            Get a Quote
+          <a href={site.phoneHref} className="header-phone">
+            {site.phoneDisplay}
+          </a>
+          <Link href="/contact#quote" className="btn btn-red nav-cta">
+            Get a quote
           </Link>
         </nav>
         <button

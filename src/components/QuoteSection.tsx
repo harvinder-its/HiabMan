@@ -3,8 +3,8 @@ import { Clock, Mail, MapPin, Phone } from "@/components/Icons";
 import { site } from "@/lib/site";
 
 export default function QuoteSection({
-  heading = "Get a Free Quote Today",
-  text = "Ready to get your job done? Reach out and we'll give you a fast, no-obligation quote. We're friendly, responsive, and easy to deal with.",
+  heading = "Get a free quote",
+  text = "Tell us what needs lifting and where. We'll come back with a clear price, usually within the hour.",
   defaultLocation,
   headingLevel = "h2",
 }: {
@@ -18,16 +18,15 @@ export default function QuoteSection({
     <section className="section contact" id="quote">
       <div className="container contact-grid">
         <div>
-          <p className="eyebrow eyebrow-muted">Let&rsquo;s Talk</p>
           <H className="contact-title">{heading}</H>
-          <p className="section-sub left">{text}</p>
+          <p className="section-sub">{text}</p>
           <ul className="contact-list">
             <li>
               <span className="contact-icon">
                 <Phone size={22} />
               </span>
               <div>
-                <small>Phone / Text</small>
+                <small>Call or text</small>
                 <a href={site.phoneHref}>{site.phoneDisplay}</a>
               </div>
             </li>
@@ -45,7 +44,7 @@ export default function QuoteSection({
                 <MapPin size={22} />
               </span>
               <div>
-                <small>Service Area</small>
+                <small>Service area</small>
                 <strong>{site.serviceArea}</strong>
               </div>
             </li>

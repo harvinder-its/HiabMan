@@ -41,7 +41,7 @@ export default function AreasPage() {
 
       <section className="section">
         <div className="container">
-          <div className="section-head center">
+          <div className="section-head">
             <h2>Find HIAB hire near you</h2>
             <p className="section-sub">
               Don&rsquo;t see your suburb? We still cover it. <Link href="/contact">Get in touch</Link> for a quote.

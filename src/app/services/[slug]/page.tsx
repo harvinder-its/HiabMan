@@ -5,7 +5,7 @@ import { BlogGrid } from "@/components/BlogCard";
 import { AreaLinks, ServiceCards } from "@/components/Cards";
 import { postsForService } from "@/lib/blog";
 import FaqList from "@/components/FaqList";
-import { CircleArrowDown, Phone } from "@/components/Icons";
+import { Phone } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import QuoteSection from "@/components/QuoteSection";
@@ -115,16 +115,14 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <section className="section how">
+      <section className="section soft">
         <div className="container">
-          <div className="section-head center">
-            <p className="eyebrow">Simple Process</p>
+          <div className="section-head">
             <h2>How booking works</h2>
           </div>
           <ol className="steps">
             {steps.map((st) => (
               <li key={st.title}>
-                <CircleArrowDown size={56} strokeWidth={1.5} className="step-icon" />
                 <h3>{st.title}</h3>
                 <p>{st.text}</p>
               </li>
@@ -133,10 +131,9 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <section className="section soft">
+      <section className="section">
         <div className="container narrow">
-          <div className="section-head center">
-            <p className="eyebrow">Service Areas</p>
+          <div className="section-head">
             <h2>{s.name} across Auckland</h2>
             <p className="section-sub">
               We provide {s.name.toLowerCase()} in every part of Auckland. Choose your area for local details.
@@ -146,15 +143,16 @@ export default async function ServicePage({ params }: Props) {
         </div>
       </section>
 
-      <section className="section" id="faq">
+      <section className="section soft" id="faq">
         <div className="container narrow">
-          <div className="section-head center">
-            <p className="eyebrow">Questions</p>
+          <div className="section-head">
             <h2>{s.name} FAQ</h2>
           </div>
           <FaqList faqs={s.faqs} />
-          <p className="center-link">
-            <Link href="/faq">More HIAB hire questions →</Link>
+          <p className="faq-more">
+            <Link href="/faq" className="text-link">
+              More HIAB hire questions
+            </Link>
           </p>
         </div>
       </section>
@@ -162,8 +160,7 @@ export default async function ServicePage({ params }: Props) {
       {postsForService(s.slug).length > 0 && (
         <section className="section">
           <div className="container">
-            <div className="section-head center">
-              <p className="eyebrow">Guides</p>
+            <div className="section-head">
               <h2>Helpful guides</h2>
             </div>
             <BlogGrid posts={postsForService(s.slug).slice(0, 3)} headingLevel="h3" />
@@ -174,7 +171,7 @@ export default async function ServicePage({ params }: Props) {
       {related.length > 0 && (
         <section className="section soft">
           <div className="container">
-            <div className="section-head center">
+            <div className="section-head">
               <h2>Related services</h2>
             </div>
             <ServiceCards items={related} />

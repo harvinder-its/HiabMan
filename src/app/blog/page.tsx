@@ -45,9 +45,8 @@ export default function BlogIndex() {
       <section className="blog-head">
         <div className="container">
           <Breadcrumbs crumbs={[{ name: "Blog", path: "/blog" }]} />
-          <p className="eyebrow">HiabMan Blog</p>
-          <h1>HIAB Hire Guides and Tips</h1>
-          <p className="section-sub left">
+          <h1>HIAB hire guides and tips</h1>
+          <p className="section-sub">
             Practical advice on moving heavy things around Auckland: spa pools, sleepouts, shipping containers, building
             materials and everything in between.
           </p>

@@ -42,7 +42,7 @@ export default function ServicesPage() {
 
       <section className="section">
         <div className="container">
-          <div className="section-head center">
+          <div className="section-head">
             <h2>Our HIAB Services</h2>
             <p className="section-sub">
               Every service comes with a certified operator, full insurance and an upfront quote. Not sure which one fits

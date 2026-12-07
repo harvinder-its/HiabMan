@@ -61,9 +61,8 @@ export default async function CategoryPage({ params }: Props) {
               { name: c.name, path },
             ]}
           />
-          <p className="eyebrow">Category</p>
           <h1>{c.name}</h1>
-          <p className="section-sub left">{c.intro}</p>
+          <p className="section-sub">{c.intro}</p>
           <CategoryNav active={c.slug} />
         </div>
       </section>

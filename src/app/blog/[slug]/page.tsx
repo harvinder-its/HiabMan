@@ -90,14 +90,14 @@ export default async function PostPage({ params }: Props) {
             )}
             <h1>{p.title}</h1>
             <p className="post-meta">
-              By HiabMan · <time dateTime={p.date}>{formatDate(p.date)}</time>
+              By HiabMan, <time dateTime={p.date}>{formatDate(p.date)}</time>
               {p.updated && (
                 <>
                   {" "}
-                  · Updated <time dateTime={p.updated}>{formatDate(p.updated)}</time>
+                  (updated <time dateTime={p.updated}>{formatDate(p.updated)}</time>)
                 </>
-              )}{" "}
-              · {readMinutes(p)} min read
+              )}
+              . {readMinutes(p)} min read
             </p>
           </div>
         </header>
@@ -184,7 +184,7 @@ export default async function PostPage({ params }: Props) {
       {related.length > 0 && (
         <section className="section soft">
           <div className="container">
-            <div className="section-head center">
+            <div className="section-head">
               <h2>Related articles</h2>
             </div>
             <BlogGrid posts={related} headingLevel="h3" />

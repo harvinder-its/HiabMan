@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="container footer-cols">
         <div className="footer-brand">
           <Link href="/" aria-label="HiabMan home">
-            <Image src="/images/hiabman-logo-white.webp" alt="HiabMan logo" width={96} height={112} />
+            <Image src="/images/hiabman-logo-white.webp" alt="HiabMan logo" width={72} height={84} />
           </Link>
           <p className="footer-tag">HIAB truck hire specialists in Auckland, New Zealand. Certified operator, fully insured, 7 days.</p>
           <p className="footer-contact">
@@ -42,7 +42,7 @@ export default function Footer() {
           </ul>
         </nav>
         <nav aria-label="Service areas">
-          <p className="footer-head">Service Areas</p>
+          <p className="footer-head">Service areas</p>
           <ul className="footer-areas">
             {areas.map((a) => (
               <li key={a.slug}>
@@ -58,16 +58,16 @@ export default function Footer() {
               <Link href="/about">About HiabMan</Link>
             </li>
             <li>
-              <Link href="/faq">HIAB Hire FAQ</Link>
+              <Link href="/faq">HIAB hire FAQ</Link>
             </li>
             <li>
-              <Link href="/blog">Blog &amp; Guides</Link>
+              <Link href="/blog">Blog and guides</Link>
             </li>
             <li>
-              <Link href="/contact">Contact &amp; Quote</Link>
+              <Link href="/contact">Contact and quote</Link>
             </li>
             <li>
-              <Link href="/privacy-policy">Privacy Policy</Link>
+              <Link href="/privacy-policy">Privacy policy</Link>
             </li>
             <li>
               <a href={site.googleProfile} target="_blank" rel="noopener noreferrer">
@@ -78,9 +78,9 @@ export default function Footer() {
         </nav>
       </div>
       <div className="container footer-bottom">
-        <span>© {new Date().getFullYear()} HiabMan.co.nz · All rights reserved</span>
+        <span>© {new Date().getFullYear()} HiabMan.co.nz. All rights reserved.</span>
         <span>
-          Powered By{" "}
+          Powered by{" "}
           <a href="https://thehawktech.com/" target="_blank" rel="noopener">
             The Hawk Tech
           </a>
