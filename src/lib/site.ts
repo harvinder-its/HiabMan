@@ -16,12 +16,13 @@ export const site = {
 };
 
 export const navLinks = [
-  { href: "#services", label: "Services" },
-  { href: "#what", label: "What We Lift" },
-  { href: "#how", label: "How It Works" },
-  { href: "#why", label: "Why Us" },
-  { href: "#gallery", label: "Gallery" },
-];
+  { href: "/", label: "Home" },
+  { href: "/services", label: "Services", menu: "services" },
+  { href: "/areas", label: "Service Areas", menu: "areas" },
+  { href: "/about", label: "About" },
+  { href: "/faq", label: "FAQ" },
+  { href: "/contact", label: "Contact" },
+] as const;
 
 export const heroStats = [
   { value: "100%", label: "Certified Operator" },
@@ -154,26 +155,3 @@ export const jobTypes = [
   "Other / Not Sure",
 ];
 
-// Matches the Google Business Profile service area.
-export const areasServed = [
-  "Auckland",
-  "North Shore",
-  "Albany",
-  "Takapuna",
-  "Devonport",
-  "Henderson",
-  "New Lynn",
-  "Avondale",
-  "Howick",
-  "Botany Downs",
-  "Pakuranga",
-  "Flat Bush",
-  "Manukau",
-  "Papatoetoe",
-  "Otahuhu",
-  "Mangere",
-  "Manurewa",
-  "Papakura",
-  "Drury",
-  "Pukekohe",
-];

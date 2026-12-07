@@ -1,11 +1,13 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { jobTypes, site } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
-export default function QuoteForm() {
+export default function QuoteForm({ defaultLocation }: { defaultLocation?: string }) {
+  const pathname = usePathname();
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
 
@@ -33,7 +35,7 @@ export default function QuoteForm() {
 
   return (
     <form className="quote-form" onSubmit={onSubmit} noValidate={false}>
-      <h3>Quick Quote Request</h3>
+      <p className="form-title">Quick Quote Request</p>
       <div className="form-row">
         <label>
           <span>
@@ -69,7 +71,7 @@ export default function QuoteForm() {
         <span>
           Location / Suburb <em>*</em>
         </span>
-        <input name="location" type="text" placeholder="Location / Suburb" required />
+        <input name="location" type="text" placeholder="Location / Suburb" required defaultValue={defaultLocation} />
       </label>
       <label>
         <span>
@@ -82,6 +84,7 @@ export default function QuoteForm() {
           placeholder="Describe what needs lifting, approximate weight, access situation, preferred date…"
         />
       </label>
+      <input type="hidden" name="page" value={pathname} />
       {/* Honeypot field for bots */}
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="hp" aria-hidden="true" />
       <button type="submit" className="btn btn-red btn-block" disabled={status === "sending"}>

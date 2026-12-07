@@ -29,6 +29,7 @@ export async function POST(request: Request) {
   const email = clean(body.email, 160);
   const jobType = clean(body.jobType, 80);
   const location = clean(body.location, 120);
+  const page = clean(body.page, 200);
   const details = String(body.details ?? "").trim().slice(0, 3000);
 
   if (!name || !phone || !jobType || !location || !details) {
@@ -59,6 +60,7 @@ export async function POST(request: Request) {
     ["Job type", jobType],
     ["Location / suburb", location],
     ["Job details", details],
+    ["Sent from page", page || "/"],
   ];
 
   try {
