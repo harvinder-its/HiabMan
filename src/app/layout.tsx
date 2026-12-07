@@ -31,6 +31,9 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["/images/hiabman-og.jpg"] },
   robots: { index: true, follow: true },
   formatDetection: { telephone: false },
+  other: {
+    "google-site-verification": "nTJDoKW3lxFStSy2JuKajWyl5yqtglMbgpRLDnBAZzg",
+  },
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff" };
