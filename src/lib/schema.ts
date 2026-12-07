@@ -1,7 +1,7 @@
 import { areas } from "./areas";
 import type { Faq, Service } from "./services";
 import { services } from "./services";
-import { site } from "./site";
+import { site, testimonials } from "./site";
 
 export const BUSINESS_ID = `${site.url}/#business`;
 export const WEBSITE_ID = `${site.url}/#website`;
@@ -48,6 +48,14 @@ export function businessLd() {
           availableLanguage: "English",
         },
         sameAs: [site.facebook, site.instagram, site.googleProfile],
+        // Mirrors the review block on the home page: 5.0 on Google, the
+        // reviews shown in the testimonials data.
+        aggregateRating: {
+          "@type": "AggregateRating",
+          ratingValue: 5.0,
+          reviewCount: testimonials.length,
+          bestRating: 5,
+        },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "HIAB services",

@@ -17,7 +17,10 @@ Columns will be created automatically on the first row.
 In the sheet: Extensions > Apps Script, paste this, then Save:
 
 ```javascript
-function postLeads(e) {
+// Apps Script Web Apps receive POSTs at doPost(e) - the name must be exactly doPost.
+function doPost(e) {
+  // The event object only exists on an HTTP POST to the Web App.
+  if (!e || !e.postData) return;
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   var b = JSON.parse(e.postData.contents);
   var headers = ["Time (NZT)", "Event", "Page", "CTA", "Name", "Phone", "Email", "Job type", "Suburb", "Details"];
@@ -60,7 +63,22 @@ Still in Apps Script:
 3. Who has access: **Anyone** (it only accepts POST with a random URL, so anyone can read it but only the site knows the URL)
 4. Deploy, copy the Web app URL (ends in `/exec`)
 
-## 4. Point Vercel at the Web App
+### Updating the code later (same URL)
+
+If you change `Code.gs`, the deployed Web App keeps the old version until you redeploy. The `/exec` URL does not change:
+
+1. Save the new `Code.gs`
+2. Deploy > Manage deployments > pencil (Edit) icon on the existing deployment > Version: **New version**
+3. Deploy. The same `/exec` URL now serves the new code.
+
+## 4. Confirm it works
+
+After deploying, two checks:
+
+- GET the Web app URL in a browser tab. It should say "HiabMan lead tracker is armed".
+- The site POSTs to it on every lead action. The first real lead (a Call now tap or a form submit) appends the first row with headers.
+
+## 5. Point Vercel at the Web App
 
 1. Vercel dashboard > hiabman > Settings > Environment Variables
 2. Add `LEADS_WEBHOOK_URL` = the `/exec` URL (All environments)

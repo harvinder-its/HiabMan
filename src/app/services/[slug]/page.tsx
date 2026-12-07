@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogGrid } from "@/components/BlogCard";
 import { AreaLinks, ServiceCards } from "@/components/Cards";
+import MidCta from "@/components/MidCta";
 import { postsForService } from "@/lib/blog";
 import FaqList from "@/components/FaqList";
 import { Phone } from "@/components/Icons";
@@ -59,6 +60,13 @@ export default async function ServicePage({ params }: Props) {
       <section className="section">
         <div className="container content-grid">
           <article className="prose">
+            {s.faqs[0] && (
+              <div className="quick-answer">
+                <p className="qa-label">Quick answer</p>
+                <strong>{s.faqs[0].q}</strong>
+                <p>{s.faqs[0].a}</p>
+              </div>
+            )}
             {s.sections.map((sec) => (
               <div key={sec.h2}>
                 <h2>{sec.h2}</h2>
@@ -114,6 +122,8 @@ export default async function ServicePage({ params }: Props) {
           </aside>
         </div>
       </section>
+
+      <MidCta service={s.name} />
 
       <section className="section soft">
         <div className="container">

@@ -1112,6 +1112,29 @@ p {
   border-radius: 0 var(--radius-s) var(--radius-s) 0;
   color: #3a444e;
 }
+.quick-answer {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--red);
+  border-radius: var(--radius-s);
+  background: var(--paper);
+  padding: 20px 24px;
+  margin: 0 0 32px;
+}
+.quick-answer .qa-label {
+  font: 600 14px/1.2 var(--font);
+  color: var(--steel);
+  margin: 0 0 10px;
+}
+.quick-answer strong {
+  font: 700 21px/1.3 var(--display);
+  display: block;
+  margin-bottom: 8px;
+  letter-spacing: -0.01em;
+}
+.quick-answer p {
+  color: #3a444e;
+  margin: 0;
+}
 .table-wrap {
   overflow-x: auto;
   margin: 8px 0 24px;
@@ -1865,5 +1888,81 @@ p {
   .mc-quote {
     background: var(--red);
     color: var(--white);
+  }
+}
+
+/* ---------- Desktop CTA dock (mobile uses the fixed bottom bar) ---------- */
+.cta-dock {
+  display: none;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 50;
+  flex-direction: column;
+  gap: 10px;
+}
+@media (min-width: 1181px) {
+  .cta-dock {
+    display: flex;
+  }
+}
+.cta-dock .btn {
+  min-height: 52px;
+  padding: 0 20px;
+  box-shadow: 0 10px 24px -8px rgba(28, 35, 43, 0.45);
+}
+.cta-dock-call {
+  background: var(--ink);
+  color: var(--white);
+}
+.cta-dock-call:hover {
+  background: #2c3641;
+}
+
+/* ---------- Mid-page conversion band ---------- */
+.mid-cta {
+  background: var(--ink);
+  color: var(--white);
+  padding: 40px 0;
+}
+.mid-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.mid-cta-title {
+  font: 700 28px/1.15 var(--display);
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+.mid-cta p:not(.mid-cta-title) {
+  color: #c9d0d6;
+  font-size: 16px;
+}
+.mid-cta-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.mid-cta .btn-outline {
+  border-color: rgba(255, 255, 255, 0.5);
+  color: var(--white);
+}
+.mid-cta .btn-outline:hover {
+  background: var(--white);
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  .mid-cta {
+    padding: 32px 0;
+  }
+  .mid-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .mid-cta-title {
+    font-size: 24px;
   }
 }

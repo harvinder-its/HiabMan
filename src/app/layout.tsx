@@ -5,6 +5,7 @@ import "@fontsource/barlow/600.css";
 import "@fontsource/barlow-semi-condensed/600.css";
 import "@fontsource/barlow-semi-condensed/700.css";
 import "./globals.css";
+import CtaDock from "@/components/CtaDock";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import { Phone } from "@/components/Icons";
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
         <main id="content">{children}</main>
         <Footer />
+        <CtaDock />
         <div className="mobile-call">
           <a href={site.phoneHref} className="mc-call">
             <Phone size={18} /> Call now
