@@ -77,9 +77,9 @@ Ready to move yours? See our [shed and sleepout relocation service](/services/sh
   {
     slug: "sleepout-building-consent-rules-nz",
     title: "Do You Need Consent for a Sleepout in NZ? The 30m² Rules Explained",
-    metaTitle: "Sleepout Consent Rules NZ: The 30m2 Exemption Explained | HiabMan",
+    metaTitle: "Sleepout Consent Rules NZ: 30m2 Exemption Explained",
     metaDescription:
-      "Do you need building consent for a sleepout in NZ? A plain-English summary of the 10 to 30m2 exemptions, the no kitchen or bathroom rule and what to check first.",
+      "Do you need building consent for a sleepout in NZ? A plain-English guide to the 10 to 30m2 exemptions, the no kitchen or bathroom rule and what to check.",
     excerpt:
       "Sleepouts up to 30m² can often be built without building consent, but only if they meet the conditions. Here is a plain-English summary before you buy or move one.",
     category: "sheds-sleepouts",
@@ -358,9 +358,9 @@ Before the truck arrives, read our [site preparation checklist](/blog/how-to-pre
   {
     slug: "how-to-prepare-your-site-for-a-hiab-lift",
     title: "How to Prepare Your Site for a HIAB Lift: A Checklist",
-    metaTitle: "How to Prepare Your Site for a HIAB Lift: Checklist | HiabMan",
+    metaTitle: "How to Prepare Your Site for a HIAB Lift | HiabMan",
     metaDescription:
-      "Get your site ready for a HIAB crane truck: parking and access, ground conditions, power lines, the drop-off area and what to have ready on the day. Free checklist.",
+      "Get your site ready for a HIAB crane truck: parking and access, ground conditions, power lines, the drop-off spot and what to have ready on the day.",
     excerpt:
       "A well-prepared site means a faster, safer and cheaper lift. Run through this checklist before the HIAB arrives.",
     category: "pricing-planning",

@@ -7,7 +7,7 @@ import { pageMeta } from "@/lib/meta";
 import { abs, BUSINESS_ID, webPageLd } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-const title = "HIAB Hire Blog | Spa Pool, Sleepout & Container Guides | HiabMan";
+const title = "HIAB Hire Blog | Spa Pool, Sleepout & Container Guides";
 const description =
   "Practical guides from Auckland's HIAB specialist: moving spa pools, sleepouts and containers, HIAB hire costs, site preparation and consent rules.";
 

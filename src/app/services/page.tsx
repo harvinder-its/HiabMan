@@ -8,9 +8,9 @@ import { pageMeta } from "@/lib/meta";
 import { abs, webPageLd } from "@/lib/schema";
 import { services } from "@/lib/services";
 
-const title = "HIAB Services Auckland | Lifting, Transport & Placement | HiabMan";
+const title = "HIAB Services Auckland | Lifting & Transport | HiabMan";
 const description =
-  "HIAB truck hire, spa pool delivery, shed and sleepout relocation, container transport, construction lifting and machinery moves across Auckland. Certified operator.";
+  "HIAB truck hire, spa pool delivery, shed relocation, container transport, building materials and machinery moves across Auckland. Certified operator.";
 
 export const metadata = pageMeta({ title, description, path: "/services" });
 

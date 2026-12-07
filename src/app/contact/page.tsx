@@ -7,9 +7,9 @@ import { pageMeta } from "@/lib/meta";
 import { webPageLd } from "@/lib/schema";
 import { site } from "@/lib/site";
 
-const title = "Contact HiabMan | Free HIAB Hire Quote Auckland | 022 033 4410";
+const title = "Contact HiabMan | Free HIAB Hire Quote Auckland";
 const description =
-  "Get a free HIAB truck hire quote in Auckland. Call or text 022 033 4410, email info@hiabman.co.nz or send a quote request online. 7 days, same day available.";
+  "Get a free HIAB truck hire quote in Auckland. Call or text 022 033 4410, email info@hiabman.co.nz or request a quote online. 7 days a week.";
 
 export const metadata = pageMeta({ title, description, path: "/contact" });
 

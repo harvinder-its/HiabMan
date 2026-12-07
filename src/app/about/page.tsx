@@ -12,7 +12,7 @@ import { reasons } from "@/lib/site";
 
 const title = "About HiabMan | Owner-Operated HIAB Truck Hire in Auckland";
 const description =
-  "HiabMan is an owner-operated HIAB truck hire business in Auckland. One truck, one certified operator, upfront quotes and a specialty in tight residential access.";
+  "HiabMan is an owner-operated HIAB truck hire business in Auckland. One truck, one certified operator, upfront quotes and tight access expertise.";
 
 export const metadata = pageMeta({ title, description, path: "/about" });
 

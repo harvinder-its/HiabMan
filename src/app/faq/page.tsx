@@ -8,9 +8,9 @@ import { pageMeta } from "@/lib/meta";
 import { faqLd, webPageLd } from "@/lib/schema";
 import { services } from "@/lib/services";
 
-const title = "HIAB Hire FAQ | Costs, Weight Limits & Booking | HiabMan Auckland";
+const title = "HIAB Hire FAQ | Costs, Weight Limits & Booking | HiabMan";
 const description =
-  "Answers to common HIAB hire questions: what a HIAB is, how much it costs, weight limits, same-day bookings, site preparation and the Auckland areas we cover.";
+  "Answers to common HIAB hire questions: costs, weight limits, same-day bookings, site preparation and the Auckland areas we cover.";
 
 export const metadata = pageMeta({ title, description, path: "/faq" });
 

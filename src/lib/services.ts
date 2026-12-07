@@ -27,7 +27,7 @@ export const services: Service[] = [
   {
     slug: "hiab-truck-hire",
     name: "HIAB Truck Hire",
-    metaTitle: "Crane Truck Hire With Operator Auckland | Truck With HIAB | HiabMan",
+    metaTitle: "Crane Truck Hire With Operator, Auckland | HiabMan",
     metaDescription:
       "Hire a truck with a HIAB crane and a certified operator anywhere in Auckland. Lift, transport and place heavy items in one trip. Same-day available.",
     h1: "Crane Truck Hire With Operator in Auckland",
@@ -103,9 +103,9 @@ export const services: Service[] = [
   {
     slug: "spa-pool-delivery",
     name: "Spa Pool Delivery & Placement",
-    metaTitle: "Spa Pool Delivery & Crane Lift Auckland | Hot Tub Moving | HiabMan",
+    metaTitle: "Spa Pool Delivery & Crane Lift Auckland | HiabMan",
     metaDescription:
-      "Spa pool and hot tub delivery, relocation and crane placement across Auckland. Lifted over fences, houses and onto decks by a certified HIAB operator. Free quote.",
+      "Spa pool and hot tub delivery, relocation and crane placement across Auckland. Lifted over fences, houses and onto decks by a certified operator.",
     h1: "Spa Pool Delivery and Placement in Auckland",
     eyebrow: "Spa Pools & Hot Tubs",
     intro:
@@ -160,7 +160,7 @@ export const services: Service[] = [
   {
     slug: "shed-sleepout-relocation",
     name: "Shed & Sleepout Relocation",
-    metaTitle: "Shed & Sleepout Relocation Auckland | Cabin Transport | HiabMan",
+    metaTitle: "Shed & Sleepout Relocation Auckland | HiabMan",
     metaDescription:
       "Move sheds, sleepouts, cabins and small buildings across Auckland with a HIAB crane truck. Lifted, transported and placed on your site. Free quote.",
     h1: "Shed and Sleepout Relocation in Auckland",
@@ -213,7 +213,7 @@ export const services: Service[] = [
     name: "Shipping Container Transport",
     metaTitle: "Shipping Container Transport & Placement Auckland | HiabMan",
     metaDescription:
-      "Shipping container delivery, relocation and placement across Auckland with a HIAB crane truck. Ideal for storage containers on residential and building sites.",
+      "Shipping container delivery, relocation and placement across Auckland with a HIAB crane truck. Storage containers for homes and building sites.",
     h1: "Shipping Container Transport in Auckland",
     eyebrow: "Container Delivery & Placement",
     intro:
@@ -260,9 +260,9 @@ export const services: Service[] = [
   {
     slug: "construction-materials-delivery",
     name: "Construction Site Support",
-    metaTitle: "Building Materials Delivery & Crane Lifting Auckland | HiabMan",
+    metaTitle: "Building Materials Delivery & Crane Lifts Auckland | HiabMan",
     metaDescription:
-      "HIAB crane truck support for Auckland builders: steel beams, trusses, frames, panels, concrete products and building materials delivered and placed on site.",
+      "HIAB crane truck support for Auckland builders: steel beams, trusses, frames, panels and building materials delivered and placed on site.",
     h1: "Construction Site Deliveries and Lifting in Auckland",
     eyebrow: "Builders & Contractors",
     intro:
@@ -309,9 +309,9 @@ export const services: Service[] = [
   {
     slug: "machinery-transport",
     name: "Machinery & Equipment Transport",
-    metaTitle: "Machinery & Equipment Transport Auckland | HIAB Lifting | HiabMan",
+    metaTitle: "Machinery & Equipment Transport Auckland | HiabMan",
     metaDescription:
-      "Move machinery, generators, HVAC units and heavy equipment across Auckland with a HIAB crane truck. Lifted, transported and placed by a certified operator.",
+      "Move machinery, generators, HVAC units and heavy equipment across Auckland with a HIAB crane truck, lifted and placed by a certified operator.",
     h1: "Machinery and Equipment Transport in Auckland",
     eyebrow: "Machinery, Generators & HVAC",
     intro:
@@ -354,7 +354,7 @@ export const services: Service[] = [
   {
     slug: "portacom-transport",
     name: "Portacom & Site Office Transport",
-    metaTitle: "Portacom Transport & Site Office Relocation Auckland | HiabMan",
+    metaTitle: "Portacom & Site Office Transport Auckland | HiabMan",
     metaDescription:
       "Portacom, site office and small cabin transport across Auckland with a HIAB crane truck. Lifted on and off the truck and placed in position. Free quote.",
     h1: "Portacom and Site Office Transport in Auckland",
@@ -401,7 +401,7 @@ export const services: Service[] = [
     name: "Residential & Tight Access Lifting",
     metaTitle: "Residential & Tight Access HIAB Lifting Auckland | HiabMan",
     metaDescription:
-      "HIAB lifting for homeowners: tight sections, steep driveways, over fences and into backyards. Compact crane truck for residential Auckland. Same-day available.",
+      "HIAB lifting for homeowners: tight sections, steep driveways, over fences and into backyards. Compact crane truck, same day available in Auckland.",
     h1: "Residential and Tight Access HIAB Lifting",
     eyebrow: "Homeowners & Tight Sites",
     intro:

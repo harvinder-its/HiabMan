@@ -22,8 +22,8 @@ export function generateStaticParams() {
 }
 
 const metaFor = (name: string) => ({
-  title: `HIAB Truck Hire ${name} | Crane Truck Hire ${name} | HiabMan`,
-  description: `HIAB truck hire in ${name}, Auckland. Spa pools, sheds, containers, building materials and machinery lifted and placed by a certified operator. Free quote.`,
+  title: `HIAB & Crane Truck Hire ${name} | HiabMan`,
+  description: `HIAB truck hire in ${name}, Auckland. Spa pools, sheds, containers, steel and machinery lifted and placed by a certified operator. Free quote.`,
 });
 
 export async function generateMetadata({ params }: Props) {

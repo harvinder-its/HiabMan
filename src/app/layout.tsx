@@ -17,7 +17,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: "HIAB Truck Hire Auckland | Crane Truck Lifting & Delivery | HiabMan",
+  title: "HIAB Truck Hire Auckland | Crane Truck Lifting | HiabMan",
   description:
     "Auckland's dedicated HIAB truck hire specialist. Certified operator for spa pools, sheds, containers, steel beams and machinery. Tight access experts, same-day available.",
   openGraph: {

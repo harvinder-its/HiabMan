@@ -16,9 +16,9 @@ import { webPageLd } from "@/lib/schema";
 import { services } from "@/lib/services";
 import { reasons, site, steps, testimonials } from "@/lib/site";
 
-const title = "HIAB Truck Hire Auckland | Crane Truck Lifting & Delivery | HiabMan";
+const title = "HIAB Truck Hire Auckland | Crane Truck Lifting | HiabMan";
 const description =
-  "Auckland's HIAB truck hire specialist. Certified operator for spa pools, sheds, containers, steel beams and machinery. Tight access experts, same-day available.";
+  "Auckland HIAB truck hire with a certified operator. Spa pools, sheds, containers, steel and machinery lifted and placed. Tight access, same day available.";
 
 export const metadata = pageMeta({ title, description, path: "/" });
 

@@ -6,7 +6,7 @@ export const posts1: Post[] = [
     title: "What Is a HIAB Truck? A Simple Guide for Auckland Homeowners",
     metaTitle: "What Is a HIAB Truck? Meaning, Uses & How It Works | HiabMan",
     metaDescription:
-      "What is a HIAB? A plain-English guide to HIAB trucks: what the name means, how a truck-mounted crane works, what it can lift and when to hire one in Auckland.",
+      "What is a HIAB? A plain-English guide: what the name means, how a truck-mounted crane works, what it can lift and when to hire one in Auckland.",
     excerpt:
       "HIAB is one of those words everyone in the trades uses and nobody explains. Here is what a HIAB truck is, how it works and when it is the right tool for your job.",
     category: "hiab-guides",
@@ -88,7 +88,7 @@ You do not need anything yourself when you hire a HIAB with an operator. Operati
     title: "How Much Does HIAB Hire Cost in Auckland?",
     metaTitle: "HIAB Hire Cost Auckland: What Affects the Price | HiabMan",
     metaDescription:
-      "How much does HIAB hire cost in Auckland? Learn how HIAB jobs are priced (hourly vs fixed), the 6 things that change the cost and how to get an accurate quote.",
+      "How much does HIAB hire cost in Auckland? How jobs are priced (hourly or fixed), the 6 things that change the cost and how to get an accurate quote.",
     excerpt:
       "HIAB pricing is not one fixed number. Here is how jobs are usually charged, what pushes the price up or down, and how to get a quote you can rely on.",
     category: "pricing-planning",
@@ -175,7 +175,7 @@ The fastest way to know the cost is to ask. Call or text 022 033 4410 with photo
     title: "HIAB vs Crane Truck vs Mobile Crane: Which Do You Need?",
     metaTitle: "HIAB vs Crane vs Mobile Crane: Which Do You Need? | HiabMan",
     metaDescription:
-      "HIAB, crane truck or mobile crane? Compare what each one does, how they differ on cost, reach and access, and which suits spa pools, sheds, containers and builds.",
+      "HIAB, crane truck or mobile crane? How they differ on cost, reach and access, and which suits spa pools, sheds, containers and building jobs.",
     excerpt:
       "Booking the wrong machine costs time and money. Here is the difference between a HIAB, a crane truck and a mobile crane, and which one suits your job.",
     category: "hiab-guides",
@@ -327,9 +327,9 @@ The cost depends on the distance, the spa's weight and the access at both ends. 
   {
     slug: "how-to-drain-a-spa-pool",
     title: "How to Drain a Spa Pool Before Moving or Cleaning It",
-    metaTitle: "How to Drain a Spa Pool (Before Moving or Cleaning) | HiabMan",
+    metaTitle: "How to Drain a Spa Pool Before Moving or Cleaning",
     metaDescription:
-      "How to drain and empty a spa pool safely: turning off power, using the drain valve or a pump, where to put the water in Auckland, and getting the last bit out.",
+      "How to drain a spa pool safely: turn off the power, use the drain valve or a pump, where the water can go in Auckland, and getting the last bit out.",
     excerpt:
       "Whether you are moving your spa or giving it a deep clean, here is how to drain it properly and where the water should go.",
     category: "spa-pools",
@@ -399,9 +399,9 @@ With the spa empty, it is the ideal time to wipe the shell and clean the filters
   {
     slug: "spa-pool-base-concrete-pad-guide",
     title: "Spa Pool Base Guide: Concrete Pads, Decks and Pavers",
-    metaTitle: "Spa Pool Base Guide NZ: Concrete Pad, Deck or Pavers | HiabMan",
+    metaTitle: "Spa Pool Base Guide NZ: Concrete Pad, Deck or Pavers",
     metaDescription:
-      "What base does a spa pool need? Compare concrete pads, decks and pavers, why level matters, and how to get the base ready before your spa is lifted into place.",
+      "What base does a spa pool need? Compare concrete pads, decks and pavers, why level matters, and how to prep the base before your spa is lifted in.",
     excerpt:
       "A spa pool full of water and people is heavy. Here is what kind of base it needs, and how to get it ready before delivery day.",
     category: "spa-pools",
