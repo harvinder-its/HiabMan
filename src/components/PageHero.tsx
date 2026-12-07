@@ -20,7 +20,7 @@ export default function PageHero({
 }) {
   return (
     <section className="page-hero">
-      <Image src={image.src} alt={image.alt} fill priority sizes="100vw" className="hero-bg" />
+      <Image src={image.src} alt={image.alt} fill preload fetchPriority="high" sizes="100vw" className="hero-bg" />
       <div className="hero-overlay" />
       <div className="container page-hero-content">
         <Breadcrumbs crumbs={crumbs} />

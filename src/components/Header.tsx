@@ -28,7 +28,7 @@ export default function Header({ services, areas }: { services: MenuItem[]; area
       </a>
       <div className="container header-inner">
         <Link href="/" className="header-logo" aria-label="HiabMan home">
-          <Image src="/images/hiabman-logo-white.webp" alt="HiabMan HIAB truck hire logo" width={100} height={117} priority />
+          <Image src="/images/hiabman-logo-white.webp" alt="HiabMan HIAB truck hire logo" width={100} height={117} loading="eager" />
         </Link>
         <nav
           className={`main-nav${open ? " is-open" : ""}`}

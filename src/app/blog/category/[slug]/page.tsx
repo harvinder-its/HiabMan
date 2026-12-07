@@ -5,6 +5,7 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd from "@/components/JsonLd";
 import QuoteSection from "@/components/QuoteSection";
 import { categories, getCategory, postsInCategory } from "@/lib/blog";
+import { getService } from "@/lib/services";
 import { pageMeta } from "@/lib/meta";
 import { abs, webPageLd } from "@/lib/schema";
 
@@ -33,6 +34,7 @@ export default async function CategoryPage({ params }: Props) {
   if (!c) notFound();
   const list = postsInCategory(c.slug);
   const path = `/blog/category/${c.slug}`;
+  const svc = getService(c.service);
 
   return (
     <>
@@ -61,13 +63,19 @@ export default async function CategoryPage({ params }: Props) {
           />
           <p className="eyebrow">Category</p>
           <h1>{c.name}</h1>
-          <p className="section-sub left">{c.description}</p>
+          <p className="section-sub left">{c.intro}</p>
           <CategoryNav active={c.slug} />
         </div>
       </section>
 
       <section className="section blog-list">
         <div className="container">
+          {svc && (
+            <p className="cat-service">
+              Need help with this? See our <Link href={`/services/${svc.slug}`}>{svc.name.toLowerCase()}</Link> service
+              or <Link href="/contact">get a free quote</Link>.
+            </p>
+          )}
           {list.length ? (
             <BlogGrid posts={list} />
           ) : (

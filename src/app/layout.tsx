@@ -43,7 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         />
         <main id="content">{children}</main>
         <Footer />
-        <a href={site.phoneHref} className="mobile-call" aria-label={`Call HiabMan on ${site.phoneDisplay}`}>
+        <a href={site.phoneHref} className="mobile-call">
           <Phone size={20} /> Call {site.phoneDisplay}
         </a>
       </body>

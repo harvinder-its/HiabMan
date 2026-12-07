@@ -4,8 +4,11 @@ import { categories, posts } from "@/lib/blog";
 import { abs } from "@/lib/schema";
 import { services } from "@/lib/services";
 
+const CONTENT_UPDATED = "2026-12-07T09:00:00+13:00";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  // Bump CONTENT_UPDATED when page content actually changes, so lastmod stays meaningful.
+  const now = new Date(CONTENT_UPDATED);
   const page = (path: string, priority: number, images?: string[]) => ({
     url: abs(path),
     lastModified: now,

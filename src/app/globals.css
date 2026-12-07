@@ -1,11 +1,13 @@
 :root {
-  --red: #fe0000;
-  --red-dark: #c40000;
+  --red: #e00000; /* brand red, 5:1 with white text */
+  --red-dark: #b80000;
+  --red-text: #d40000; /* red text on light backgrounds */
+  --red-light: #ff6b6b; /* red text on dark backgrounds */
   --ink: #111;
   --dark: #1a1a1a;
   --card: #333;
   --card-2: #2a2a2a;
-  --muted: #777;
+  --muted: #666;
   --light: #f8f8f8;
   --font: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-display: "Montserrat", var(--font);
@@ -1517,7 +1519,7 @@ p {
   flex-wrap: wrap;
   gap: 6px 12px;
   font-size: 13px;
-  color: #777;
+  color: #666;
 }
 .blog-meta a {
   color: var(--red);
@@ -1568,7 +1570,7 @@ p {
   line-height: 1.1;
 }
 .post-meta {
-  color: #777;
+  color: #666;
   margin-top: 16px;
   font-size: 15px;
 }
@@ -1720,4 +1722,116 @@ p {
   .post-image {
     max-width: none;
   }
+}
+
+/* ===== Accessibility contrast overrides ===== */
+.eyebrow,
+.center-link a,
+.section-sub a,
+.prose a,
+.svc-more,
+.blog-meta a,
+.breadcrumbs a:hover,
+.region-blurb a {
+  color: var(--red-text);
+}
+.btn-white {
+  color: var(--red-text);
+}
+.hero-eyebrow,
+.how .eyebrow,
+.contact-list a,
+.contact-list strong,
+.quote-form em,
+.review-card strong,
+.svc-card .svc-more,
+.footer-bottom a,
+.powered a,
+.hero-stats strong {
+  color: var(--red-light);
+}
+.hero-eyebrow::before,
+.hero-eyebrow::after {
+  background: var(--red-light);
+}
+.contact .eyebrow-muted {
+  color: #bbb;
+}
+.lift {
+  background:
+    linear-gradient(rgba(120, 0, 0, 0.35), rgba(120, 0, 0, 0.35)),
+    var(--red) url("/images/red-texture-background.webp") center/cover no-repeat;
+}
+.lift .lift-sub,
+.lift .eyebrow-white {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.stars {
+  color: #fbbf24;
+  letter-spacing: 2px;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+.review-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.review-cta {
+  background: var(--red);
+  box-shadow: none;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+.review-cta .btn {
+  justify-self: start;
+}
+.map-facade {
+  min-height: 300px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 14px;
+  text-align: center;
+  padding: 40px 20px;
+  background: #1a1a1a;
+  color: #eee;
+}
+.map-facade svg {
+  color: var(--red-light);
+}
+.map-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.eyebrow.eyebrow-white {
+  color: #fff;
+}
+.cat-service {
+  margin-bottom: 26px;
+  color: #444;
+}
+.cat-service a {
+  color: var(--red-text);
+  font-weight: 500;
+}
+.prose ol {
+  margin: 0 0 16px;
+  padding-left: 24px;
+  color: #444;
+  font-size: 17px;
+}
+.blog-card {
+  position: relative;
+}
+.blog-card-body h2 a::after,
+.blog-card-body h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.blog-meta a {
+  position: relative;
+  z-index: 1;
 }

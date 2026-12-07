@@ -10,6 +10,7 @@ import JsonLd from "@/components/JsonLd";
 import PageHero from "@/components/PageHero";
 import QuoteSection from "@/components/QuoteSection";
 import { areas } from "@/lib/areas";
+import { renderInline } from "@/lib/markdown";
 import { pageMeta } from "@/lib/meta";
 import { faqLd, serviceLd, webPageLd } from "@/lib/schema";
 import { getService, services } from "@/lib/services";
@@ -62,12 +63,12 @@ export default async function ServicePage({ params }: Props) {
               <div key={sec.h2}>
                 <h2>{sec.h2}</h2>
                 {sec.paras.map((p) => (
-                  <p key={p.slice(0, 40)}>{p}</p>
+                  <p key={p.slice(0, 40)} dangerouslySetInnerHTML={{ __html: renderInline(p) }} />
                 ))}
                 {sec.bullets && (
                   <ul>
                     {sec.bullets.map((b) => (
-                      <li key={b}>{b}</li>
+                      <li key={b} dangerouslySetInnerHTML={{ __html: renderInline(b) }} />
                     ))}
                   </ul>
                 )}

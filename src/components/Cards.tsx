@@ -17,7 +17,9 @@ export function ServiceCards({ items, suffix }: { items: Service[]; suffix?: str
               {suffix ? ` ${suffix}` : ""}
             </h3>
             <p>{s.cardText}</p>
-            <span className="svc-more">Learn more →</span>
+            <span className="svc-more" aria-hidden="true">
+              Learn more →
+            </span>
           </div>
         </Link>
       ))}

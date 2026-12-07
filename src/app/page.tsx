@@ -6,6 +6,7 @@ import { posts } from "@/lib/blog";
 import FaqList from "@/components/FaqList";
 import { CircleArrowDown, Clock, Phone, ThumbsUp } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
+import MapEmbed from "@/components/MapEmbed";
 import QuoteSection from "@/components/QuoteSection";
 import { areas, regions } from "@/lib/areas";
 import { generalFaqs } from "@/lib/faqs";
@@ -51,7 +52,8 @@ export default function Home() {
           src="/images/hiab-truck-hire-auckland-hero.webp"
           alt="HiabMan HIAB crane truck parked on a residential driveway in Auckland"
           fill
-          priority
+          preload
+          fetchPriority="high"
           sizes="100vw"
           className="hero-bg"
         />
@@ -193,12 +195,15 @@ export default function Home() {
       <section className="section reviews">
         <div className="container">
           <div className="section-head center">
-            <p className="eyebrow">Customer Reviews</p>
-            <h2>What Our Clients Say</h2>
+            <p className="eyebrow">Google Reviews</p>
+            <h2>What Our Customers Say</h2>
           </div>
           <div className="review-grid">
             {testimonials.map((t) => (
               <figure key={t.name} className="review-card">
+                <p className="stars" aria-label="5 out of 5 stars">
+                  ★★★★★
+                </p>
                 <blockquote>{t.quote}</blockquote>
                 <figcaption>
                   <strong>{t.name}</strong>
@@ -206,10 +211,17 @@ export default function Home() {
                 </figcaption>
               </figure>
             ))}
+            <div className="review-card review-cta">
+              <p className="side-title">Worked with us?</p>
+              <p>We would love to hear how it went. Your review helps other Auckland homeowners find a HIAB they can trust.</p>
+              <a href={site.reviewLink} target="_blank" rel="noopener noreferrer" className="btn btn-white">
+                Leave a Google review
+              </a>
+            </div>
           </div>
           <p className="center-link">
             <a href={site.googleProfile} target="_blank" rel="noopener noreferrer">
-              Read our reviews on Google →
+              See all HiabMan reviews on Google
             </a>
           </p>
         </div>
@@ -223,7 +235,7 @@ export default function Home() {
           </div>
           {gallery.map((g) => (
             <div key={g.src} className="gallery-item">
-              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 900px) 100vw, 25vw" />
+              <Image src={g.src} alt={g.alt} fill sizes="(max-width: 600px) 100vw, (max-width: 900px) 33vw, 25vw" />
             </div>
           ))}
         </div>
@@ -258,15 +270,7 @@ export default function Home() {
 
       <QuoteSection />
 
-      <section className="map" aria-label="HiabMan service area map">
-        <iframe
-          src={site.mapEmbed}
-          title="HiabMan Auckland on Google Maps"
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          allowFullScreen
-        />
-      </section>
+      <MapEmbed />
     </>
   );
 }

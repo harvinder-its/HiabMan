@@ -11,6 +11,7 @@ export const site = {
   facebook: "https://www.facebook.com/hiabman.co.nz",
   instagram: "https://www.instagram.com/hiabman.co.nz/",
   googleProfile: "https://www.google.com/maps?cid=8395208797254809960",
+  reviewLink: "https://search.google.com/local/writereview?placeid=ChIJLeBS-nkGU6YRaHmb3-vFgXQ",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d408338.26448700356!2d174.39694351854973!3d-36.91085258326384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6530679fa52e02d%3A0x7481c5ebdf9b7968!2sHiabMan%20Auckland!5e0!3m2!1sen!2snz!4v1779393662192!5m2!1sen!2snz",
 };
@@ -111,25 +112,18 @@ export const steps = [
   },
 ];
 
-// Same testimonials as the current WordPress site. Swap for real Google reviews once confirmed.
+// Real Google reviews from the HiabMan Business Profile (spelling tidied, wording unchanged).
 export const testimonials = [
   {
     quote:
-      "Needed a spa pool lifted over our fence onto the deck. HiabMan was prompt, professional and made a tricky job look easy. Highly recommend for anyone needing a HIAB in the area.",
-    name: "Sarah M.",
-    role: "Residential Customer",
+      "Thanks for all your hard work and delivering our spa pool on the desired spot without any hassle. Excellent communication beforehand. Very reasonable price. Highly recommend.",
+    name: "Jaskaran Singh",
+    role: "Google review · Spa pool delivery",
   },
   {
-    quote:
-      "Used HiabMan to place a sleepout on our steep section. No hesitation, great communication beforehand, and the placement was spot on. Will absolutely call them again.",
-    name: "James T.",
-    role: "Home Owner",
-  },
-  {
-    quote:
-      "Competitive rate, showed up on time and got the steel beams onto our build site without a hitch. A reliable operator who knows what they're doing. Exactly what we needed.",
-    name: "Mike R.",
-    role: "Building Contractor",
+    quote: "Excellent service.",
+    name: "Bhupinder Singh",
+    role: "Google review",
   },
 ];
 
@@ -144,7 +138,7 @@ export const gallery = [
   },
   {
     src: "/images/fassi-hiab-crane-truck-auckland.webp",
-    alt: "Fassi F65 HIAB crane mounted on HiabMan truck",
+    alt: "Fassi F65 loader crane mounted on the HiabMan truck",
   },
 ];
 

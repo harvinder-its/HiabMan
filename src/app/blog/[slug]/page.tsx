@@ -104,7 +104,7 @@ export default async function PostPage({ params }: Props) {
 
         <div className="container">
           <div className="post-image">
-            <Image src={p.image} alt={p.imageAlt} fill priority sizes="(max-width: 900px) 100vw, 860px" />
+            <Image src={p.image} alt={p.imageAlt} fill preload fetchPriority="high" sizes="(max-width: 1024px) 100vw, 850px" />
           </div>
         </div>
 

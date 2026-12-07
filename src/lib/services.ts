@@ -27,11 +27,11 @@ export const services: Service[] = [
   {
     slug: "hiab-truck-hire",
     name: "HIAB Truck Hire",
-    metaTitle: "HIAB Truck Hire Auckland | Crane Truck With Operator | HiabMan",
+    metaTitle: "Crane Truck Hire With Operator Auckland | Truck With HIAB | HiabMan",
     metaDescription:
-      "Hire a HIAB crane truck with a certified operator anywhere in Auckland. Lift, transport and place heavy items. Same-day available, upfront quotes. Call 022 033 4410.",
-    h1: "HIAB Truck Hire in Auckland",
-    eyebrow: "Crane Truck With Operator",
+      "Hire a truck with a HIAB crane and a certified operator anywhere in Auckland. Lift, transport and place heavy items in one trip. Same-day available.",
+    h1: "Crane Truck Hire With Operator in Auckland",
+    eyebrow: "Truck With HIAB Crane",
     intro:
       "Need something heavy lifted, moved and placed? HiabMan provides HIAB truck hire across Auckland with a certified operator on every job. One truck, one experienced operator and a clear quote before we start.",
     cardText: "A crane truck and certified operator for lifting, transport and placement anywhere in Auckland.",
@@ -42,7 +42,14 @@ export const services: Service[] = [
         h2: "What is a HIAB truck?",
         paras: [
           "A HIAB is a truck with a hydraulic crane (also called a loader crane or knuckle boom crane) mounted behind the cab. The crane loads the item onto the deck, the truck drives it to your site and the same crane lifts it off and places it where you want it.",
-          "Because one vehicle does the lifting and the transport, you don't need to book a separate crane, a forklift or a team of people to carry the load. That usually makes a HIAB the fastest and most cost-effective way to move heavy items that won't fit in a standard trailer.",
+          "Because one vehicle does the lifting and the transport, you don't need to book a separate crane, a forklift or a team of people to carry the load. That usually makes a HIAB the fastest and most cost-effective way to move heavy items that won't fit in a standard trailer. Read [what a HIAB truck is](/blog/what-is-a-hiab-truck) or compare a [HIAB vs a mobile crane](/blog/hiab-vs-crane-truck-vs-mobile-crane).",
+        ],
+      },
+      {
+        h2: "Our truck and crane",
+        paras: [
+          "HiabMan runs a compact flat deck truck fitted with a Fassi F65 loader crane. The smaller truck is the point: it fits down driveways and narrow streets where larger crane trucks cannot, which lets us park closer to the job and keep the crane reach short.",
+          "Lifting capacity depends on how far the crane has to reach, so we confirm every job against the crane's load chart before booking. Send us the item's weight and the distance from where the truck can park, and we will tell you straight away whether it is a fit.",
         ],
       },
       {
@@ -69,7 +76,7 @@ export const services: Service[] = [
         h2: "What affects the price",
         paras: [
           "HIAB hire is usually charged by the hour or as a fixed price for the job. The main things that affect the cost are the travel distance between pick-up and drop-off, the weight and size of the item, how much reach the crane needs and how easy the site access is.",
-          "Tell us those details when you ask for a quote and we will give you a firm price before any work begins.",
+          "Tell us those details when you ask for a quote and we will give you a firm price before any work begins. Our guide to [HIAB hire costs in Auckland](/blog/hiab-hire-cost-auckland) explains each factor, and the [site preparation checklist](/blog/how-to-prepare-your-site-for-a-hiab-lift) shows how to keep the job quick.",
         ],
       },
     ],
@@ -129,8 +136,8 @@ export const services: Service[] = [
       {
         h2: "How to prepare for a spa lift",
         paras: [
-          "Drain the spa fully before moving day and disconnect the power (an electrician should do this). Make sure the base, pad or deck is ready and level, and let us know about overhead power lines, trees or soft ground between where the truck parks and where the spa is going.",
-          "Photos of the spa, the driveway and the final position help us confirm the lift and give you an accurate quote.",
+          "Drain the spa fully before moving day (see [how to drain a spa pool](/blog/how-to-drain-a-spa-pool)) and disconnect the power (an electrician should do this). Make sure the base, pad or deck is ready and level, and let us know about overhead power lines, trees or soft ground between where the truck parks and where the spa is going.",
+          "Photos of the spa, the driveway and the final position help us confirm the lift and give you an accurate quote. Our [spa pool base guide](/blog/spa-pool-base-concrete-pad-guide) covers getting the pad or deck ready, and [how to move a spa pool](/blog/how-to-move-a-spa-pool) walks through the full process.",
         ],
       },
     ],
@@ -185,6 +192,7 @@ export const services: Service[] = [
         h2: "Preparing the site",
         paras: [
           "Have the piles, pad or foundations ready before the building arrives, and remove anything stored inside. If the building needs to be lifted over a fence or house, let us know so we can confirm the crane reach.",
+          "Before you move a sleepout onto a new section, check the [sleepout consent rules in NZ](/blog/sleepout-building-consent-rules-nz). Our step-by-step guide on [how to move a sleepout](/blog/how-to-move-a-sleepout) covers the rest.",
         ],
       },
     ],
@@ -223,7 +231,7 @@ export const services: Service[] = [
       {
         h2: "Container sizes we move",
         paras: [
-          "Smaller storage containers are well suited to our truck. Larger containers depend on weight and reach, so tell us the container size, whether it is empty or loaded, and the pick-up and drop-off locations. We will confirm the job is within our lifting range before quoting.",
+          "Smaller storage containers are well suited to our truck. Larger containers depend on weight and reach, so tell us the container size, whether it is empty or loaded, and the pick-up and drop-off locations. We will confirm the job is within our lifting range before quoting. See our [20ft container dimensions and weight guide](/blog/20ft-shipping-container-dimensions-weight) and [how to move a container on your property](/blog/how-to-move-a-shipping-container-on-your-property).",
         ],
       },
       {
@@ -272,7 +280,7 @@ export const services: Service[] = [
       {
         h2: "Building materials and site deliveries",
         paras: [
-          "From pallets of blocks and bricks to concrete products and formwork, we deliver and place materials across residential builds, renovations and small commercial projects.",
+          "From pallets of blocks and bricks to concrete products and formwork, we deliver and place materials across residential builds, renovations and small commercial projects. New to it? Read [what a HIAB delivery includes](/blog/what-is-a-hiab-delivery).",
         ],
       },
       {
@@ -321,7 +329,7 @@ export const services: Service[] = [
       {
         h2: "Generators and HVAC units",
         paras: [
-          "Generators and outdoor HVAC units are often installed in tight spots between buildings or behind fences. A HIAB places them in position without the need for a large mobile crane.",
+          "Generators and outdoor HVAC units are often installed in tight spots between buildings or behind fences. A HIAB places them in position without the need for a large mobile crane. We regularly move equipment around commercial areas such as [Manukau](/areas/manukau), [Albany](/areas/albany) and [Avondale](/areas/avondale).",
         ],
       },
       {
@@ -366,7 +374,7 @@ export const services: Service[] = [
       {
         h2: "Portacoms for homes and farms",
         paras: [
-          "Portacoms are also popular as home offices, studios and extra storage. Our compact truck can reach residential and lifestyle properties where larger transporters struggle.",
+          "Portacoms are also popular as home offices, studios and extra storage. Our compact truck can reach residential and lifestyle properties where larger transporters struggle, including rural sites around [Drury](/areas/drury) and [Pukekohe](/areas/pukekohe).",
         ],
       },
       {
@@ -422,7 +430,7 @@ export const services: Service[] = [
       {
         h2: "Safety on residential sites",
         paras: [
-          "Before every lift we check the ground, overhead power lines and the path of the load. Please keep children and pets clear of the work area and let us know about anything buried under the driveway, such as water tanks or pipes.",
+          "Before every lift we check the ground, overhead power lines and the path of the load. Please keep children and pets clear of the work area and let us know about anything buried under the driveway, such as water tanks or pipes. Our [HIAB site preparation checklist](/blog/how-to-prepare-your-site-for-a-hiab-lift) lists everything to check.",
         ],
       },
     ],

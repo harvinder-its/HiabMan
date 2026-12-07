@@ -1,5 +1,6 @@
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
+import MapEmbed from "@/components/MapEmbed";
 import PageHero from "@/components/PageHero";
 import QuoteSection from "@/components/QuoteSection";
 import { pageMeta } from "@/lib/meta";
@@ -34,6 +35,19 @@ export default function ContactPage() {
             <li>Your preferred date and time</li>
             <li>Photos of the item and the site, if you can (text them to {site.phoneDisplay})</li>
           </ul>
+          <h2>What happens next</h2>
+          <ol>
+            <li>We review your details and photos, usually the same day</li>
+            <li>We confirm the lift is within our crane&rsquo;s range and send you a clear, upfront price</li>
+            <li>Once you approve the quote, we book a time that suits you</li>
+            <li>On the day we arrive, set up safely and place your item exactly where you want it</li>
+          </ol>
+          <h2>Areas we cover</h2>
+          <p>
+            All of Auckland, 7 days a week, from <Link href="/areas/north-shore">the North Shore</Link> and{" "}
+            <Link href="/areas/henderson">West Auckland</Link> to <Link href="/areas/howick">East Auckland</Link> and{" "}
+            <Link href="/areas/pukekohe">Pukekohe</Link>. See <Link href="/areas">all service areas</Link>.
+          </p>
           <p>
             Have a question first? Check the <Link href="/faq">HIAB hire FAQ</Link>.
           </p>
@@ -42,15 +56,7 @@ export default function ContactPage() {
 
       <QuoteSection heading="Send a quote request" />
 
-      <section className="map" aria-label="HiabMan service area map">
-        <iframe
-          src={site.mapEmbed}
-          title="HiabMan Auckland on Google Maps"
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-          allowFullScreen
-        />
-      </section>
+      <MapEmbed />
     </>
   );
 }

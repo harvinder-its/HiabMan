@@ -2,6 +2,10 @@ import { slugify } from "./blog";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+export function renderInline(s: string) {
+  return inline(s);
+}
+
 function inline(s: string) {
   let out = esc(s);
   out = out.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");

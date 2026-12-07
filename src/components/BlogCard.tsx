@@ -7,9 +7,9 @@ export function BlogCard({ post, headingLevel = "h2" }: { post: Post; headingLev
   const cat = getCategory(post.category);
   return (
     <article className="blog-card">
-      <Link href={`/blog/${post.slug}`} className="blog-card-img" tabIndex={-1} aria-hidden="true">
+      <div className="blog-card-img">
         <Image src={post.image} alt={post.imageAlt} fill sizes="(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw" />
-      </Link>
+      </div>
       <div className="blog-card-body">
         <p className="blog-meta">
           {cat && <Link href={`/blog/category/${cat.slug}`}>{cat.name}</Link>}
@@ -21,9 +21,9 @@ export function BlogCard({ post, headingLevel = "h2" }: { post: Post; headingLev
           <Link href={`/blog/${post.slug}`}>{post.title}</Link>
         </H>
         <p>{post.excerpt}</p>
-        <Link href={`/blog/${post.slug}`} className="svc-more">
+        <span className="svc-more" aria-hidden="true">
           Read article →
-        </Link>
+        </span>
       </div>
     </article>
   );

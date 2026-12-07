@@ -49,6 +49,12 @@ export default function AboutPage() {
               safer and often cheaper. Read more about our{" "}
               <Link href="/services/residential-lifting">residential and tight access lifting</Link>.
             </p>
+            <h2>Our truck and crane</h2>
+            <p>
+              We run a compact flat deck truck with a Fassi F65 loader crane. Every lift is checked against the crane&rsquo;s
+              load chart before we book it, so you know up front whether the job is a fit. Send us the item&rsquo;s weight
+              and where it needs to go, and we will confirm.
+            </p>
             <h2>How we work</h2>
             <ul className="why-mini">
               {reasons.map((r) => (
