@@ -40,4 +40,11 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 ## Open items
 - Submit https://hiabman.co.nz/sitemap.xml in Google Search Console.
 - Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
-- No analytics yet: add GA4 call, text and form tracking once the client's Measurement ID is available.
+- Map the dataLayer events (call_click, text_click, email_click, form_submit) to GA4 tags in the GTM container GTM-WGP7RRTX. Container loader and event firing are done in code (`src/components/GtmScript.tsx`, `src/components/TrackCta.tsx`, `src/lib/analytics.ts`); only the GA4 destination setup in GTM is left.
+
+## Analytics
+- Google Tag Manager container: `GTM-WGP7RRTX` (loader in `src/components/GtmScript.tsx`).
+- Events pushed to `dataLayer` via `src/lib/analytics.ts` `track()`:
+  - `call_click`, `text_click`, `email_click` from `src/components/TrackCta.tsx` (delegated, every tel:/sms:/mailto: link).
+  - `form_submit` from `src/components/QuoteForm.tsx` (online path). Fallback text/email taps are covered by `text_click`/`email_click`.
+- GA4 tags are configured in the GTM container, not in site code, so the repo stays container-agnostic.

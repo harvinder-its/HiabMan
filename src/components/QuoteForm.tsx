@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { track } from "@/lib/analytics";
 import { jobTypes, site } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
@@ -29,6 +30,7 @@ export default function QuoteForm({ defaultLocation }: { defaultLocation?: strin
       setStatus("sent");
       setMessage("Thanks! Your quote request has been sent. We'll be in touch shortly.");
       form.reset();
+      track("form_submit", { method: "online", page: pathname });
     } catch {
       // Never lose the lead: hand the visitor a pre-filled text or email with their details.
       const summary = [

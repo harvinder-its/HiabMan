@@ -10,6 +10,8 @@ import Header from "@/components/Header";
 import { Phone } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import QuoteLink from "@/components/QuoteLink";
+import GtmScript from "@/components/GtmScript";
+import TrackCta from "@/components/TrackCta";
 import { areas } from "@/lib/areas";
 import { businessLd } from "@/lib/schema";
 import { services } from "@/lib/services";
@@ -37,6 +39,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en-NZ">
       <body>
+        <GtmScript />
+        <TrackCta />
         <JsonLd data={businessLd()} />
         <Header
           services={services.map((s) => ({ href: `/services/${s.slug}`, label: s.name }))}
