@@ -58,7 +58,7 @@ export async function POST(request: Request) {
   const btn = (href: string, label: string, bg: string) =>
     `<a href="${href}" style="display:inline-block;background:${bg};color:#ffffff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin:0 8px 8px 0;font-family:Arial,sans-serif">${label}</a>`;
   const actions = [
-    email ? btn(`mailto:${encodeURIComponent(email)}?subject=${replySubject}&body=${replyBody}`, `Reply to ${escapeHtml(name)}`, "#d90f0f") : "",
+    email ? btn(`mailto:${escapeHtml(email)}?subject=${replySubject}&body=${replyBody}`, `Reply to ${escapeHtml(name)}`, "#d90f0f") : "",
     btn(`tel:${escapeHtml(digits)}`, `Call ${escapeHtml(phone)}`, "#1c232b"),
     btn(`sms:${escapeHtml(digits)}`, "Text customer", "#56616b"),
   ].join("");
