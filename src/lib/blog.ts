@@ -24,7 +24,7 @@ export const categories: Category[] = [
   {
     slug: "spa-pools",
     name: "Spa Pools",
-    description: "Moving, draining, lifting and placing spa pools and hot tubs.",
+    description: "How to drain, prepare the base and lift and place a spa pool or hot tub, with NZ rules and HIAB hire tips.",
     intro:
       "Spa pools are one of the most common things we lift. These guides cover draining a spa, preparing the base or deck, and moving a spa across the backyard or across Auckland, including lifts over fences and houses.",
     service: "spa-pool-delivery",

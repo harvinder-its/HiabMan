@@ -81,7 +81,7 @@ export default function Footer() {
         <span>© {new Date().getFullYear()} HiabMan.co.nz. All rights reserved.</span>
         <span>
           Powered by{" "}
-          <a href="https://thehawktech.com/" target="_blank" rel="noopener">
+          <a href="https://thehawktech.com/" target="_blank" rel="noopener nofollow">
             The Hawk Tech
           </a>
         </span>

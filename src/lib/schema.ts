@@ -1,7 +1,7 @@
 import { areas } from "./areas";
 import type { Faq, Service } from "./services";
 import { services } from "./services";
-import { site, testimonials } from "./site";
+import { site } from "./site";
 
 export const BUSINESS_ID = `${site.url}/#business`;
 export const WEBSITE_ID = `${site.url}/#website`;
@@ -48,14 +48,10 @@ export function businessLd() {
           availableLanguage: "English",
         },
         sameAs: [site.facebook, site.instagram, site.googleProfile],
-        // Mirrors the review block on the home page: 5.0 on Google, the
-        // reviews shown in the testimonials data.
-        aggregateRating: {
-          "@type": "AggregateRating",
-          ratingValue: 5.0,
-          reviewCount: testimonials.length,
-          bestRating: 5,
-        },
+        // No self-serving aggregateRating here. Google does not render stars
+        // from a business's own markup, and the count would drift out of sync
+        // with the live Google Business Profile (3 reviews). Real stars come
+        // from the GBP link in sameAs, not from this schema.
         hasOfferCatalog: {
           "@type": "OfferCatalog",
           name: "HIAB services",
