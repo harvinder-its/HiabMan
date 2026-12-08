@@ -9,6 +9,7 @@ import { pageMeta } from "@/lib/meta";
 import { webPageLd } from "@/lib/schema";
 import { services } from "@/lib/services";
 import { reasons } from "@/lib/site";
+import { credentials, hasOperator, hasSpecs, hasTrust } from "@/lib/credentials";
 
 const title = "About HiabMan | Owner-Operated HIAB Truck Hire in Auckland";
 const description =
@@ -17,6 +18,10 @@ const description =
 export const metadata = pageMeta({ title, description, path: "/about" });
 
 export default function AboutPage() {
+  const op = credentials.operator;
+  const specs = credentials.specs;
+  const showPeople = hasOperator() || hasTrust();
+  const showSpecs = hasSpecs();
   return (
     <>
       <JsonLd data={webPageLd({ path: "/about", name: title, description, type: "AboutPage" })} />
@@ -90,6 +95,74 @@ export default function AboutPage() {
           <ServiceCards items={services.slice(0, 4)} />
         </div>
       </section>
+
+      {showPeople && (
+        <section className="section credentials">
+          <div className="container content-grid">
+            <div className="prose">
+              <div className="credentials-head">
+                {op?.photo ? (
+                  <Image
+                    src={op.photo}
+                    alt={`${op.name ?? "The HiabMan operator"}, certified HIAB operator`}
+                    width={120}
+                    height={120}
+                    className="credentials-photo"
+                  />
+                ) : null}
+                <div>
+                  <h2>{op?.name ?? "Your HiabMan operator"}</h2>
+                  {op?.role && <p className="credentials-role">{op.role}</p>}
+                  {op?.since && <p className="credentials-since">In the trade since {op.since}</p>}
+                </div>
+              </div>
+              {op?.bio && <p>{op.bio}</p>}
+              {(op?.certifications?.length ?? 0) > 0 && (
+                <>
+                  <h3>Qualifications</h3>
+                  <ul className="tick-list">
+                    {(op?.certifications ?? []).map((c, i) => (
+                      <li key={i}>
+                        {c.name}
+                        {c.issuer && ` (${c.issuer})`}
+                        {c.year && `, ${c.year}`}
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              )}
+              {credentials.nzbn && (
+                <div className="callout">
+                  <strong>New Zealand Business Number:</strong> {credentials.nzbn}
+                </div>
+              )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {showSpecs && (
+        <section className="section soft credentials-specs">
+          <div className="container">
+            <div className="section-head">
+              <h2>The truck and crane we work from</h2>
+              <p className="section-sub">Every job is planned around the machine below.</p>
+            </div>
+            <div className="specs-grid">
+              {specs?.crane && <div className="spec-card"><span>Crane</span><p>{specs.crane}</p></div>}
+              {specs?.truck && <div className="spec-card"><span>Truck</span><p>{specs.truck}</p></div>}
+              {specs?.liftCapacity && <div className="spec-card"><span>Lift capacity</span><p>{specs.liftCapacity}</p></div>}
+              {specs?.reach && <div className="spec-card"><span>Reach</span><p>{specs.reach}</p></div>}
+              {specs?.deckSize && <div className="spec-card"><span>Deck size</span><p>{specs.deckSize}</p></div>}
+            </div>
+            {credentials.insurance && (
+              <div className="callout">
+                <strong>Cover:</strong> {credentials.insurance}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
 
       <QuoteSection />
     </>

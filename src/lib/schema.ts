@@ -1,4 +1,5 @@
 import { areas } from "./areas";
+import { blogAuthor } from "./credentials";
 import type { Faq, Service } from "./services";
 import { services } from "./services";
 import { site } from "./site";
@@ -146,7 +147,10 @@ export function blogPostingLd(p: {
     image: { "@type": "ImageObject", url: abs(p.image), width: 1200, height: 630 },
     datePublished: `${p.date}T09:00:00+13:00`,
     dateModified: `${p.updated ?? p.date}T09:00:00+13:00`,
-    author: { "@type": "Organization", name: "HiabMan", url: site.url },
+    // Named operator once credentials are confirmed; brand otherwise.
+    author: blogAuthor()?.name
+      ? { "@type": "Person", name: blogAuthor()!.name, jobTitle: blogAuthor()?.role, url: abs("/about") }
+      : { "@type": "Organization", name: "HiabMan", url: site.url },
     publisher: {
       "@type": "Organization",
       "@id": BUSINESS_ID,

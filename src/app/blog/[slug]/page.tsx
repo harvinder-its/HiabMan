@@ -13,6 +13,7 @@ import { pageMeta } from "@/lib/meta";
 import { blogPostingLd, faqLd } from "@/lib/schema";
 import { getService } from "@/lib/services";
 import { site } from "@/lib/site";
+import { blogAuthor } from "@/lib/credentials";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -47,6 +48,7 @@ export default async function PostPage({ params }: Props) {
 
   const cat = getCategory(p.category);
   const service = getService(p.service);
+  const author = blogAuthor();
   const toc = headings(p.body);
   const html = renderMarkdown(p.body);
   const related = [
@@ -90,7 +92,9 @@ export default async function PostPage({ params }: Props) {
             )}
             <h1>{p.title}</h1>
             <p className="post-meta">
-              By HiabMan, <time dateTime={p.date}>{formatDate(p.date)}</time>
+              By{" "}
+              {author ? <Link href="/about">{author.name}</Link> : "HiabMan"},{" "}
+              <time dateTime={p.date}>{formatDate(p.date)}</time>
               {p.updated && (
                 <>
                   {" "}
@@ -145,6 +149,28 @@ export default async function PostPage({ params }: Props) {
                   <Link href="#quote" className="btn btn-outline">
                     Get a free quote
                   </Link>
+                </div>
+              </aside>
+            )}
+
+            {author && (
+              <aside className="post-author">
+                {author.photo ? (
+                  <Image
+                    src={author.photo}
+                    alt={`Author ${author.name}`}
+                    width={64}
+                    height={64}
+                    className="post-author-photo"
+                  />
+                ) : null}
+                <div>
+                  <p className="post-author-label">Written by</p>
+                  <p className="post-author-name">
+                    <Link href="/about">{author.name}</Link>
+                    {author.role ? ` - ${author.role}` : ""}
+                  </p>
+                  {author.bio && <p className="post-author-bio">{author.bio}</p>}
                 </div>
               </aside>
             )}
