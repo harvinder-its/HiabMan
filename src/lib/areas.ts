@@ -480,6 +480,284 @@ export const areas: Area[] = [
       },
     ],
   },
+  {
+    slug: "penrose",
+    name: "Penrose",
+    region: "East Auckland",
+    intro:
+      "Looking for HIAB hire in Penrose? We lift and place spa pools, sheds, sleepouts and building materials for homes around Penrose and the wider East.",
+    local:
+      "Penrose is a busy residential hub full of larger sections, family homes and ongoing renovations. We place spa pools and sleepouts into established backyards and deliver materials to the many local build and extension projects.",
+    access:
+      "Sections in Penrose are often flat and generous, which suits heavy placements, but mature gardens mean the drop-off point is usually well back from the street. We plan the truck position to keep the crane reach short and lift over the fence where a side path is too narrow.",
+    tip: "If the item is going behind the house, clear a straight line to the drop-off point and let us know about any overhead wires or low tree branches in the way.",
+    jobs: ["residential-lifting", "spa-pool-delivery", "construction-materials-delivery"],
+    nearby: ["east-tamaki", "flat-bush", "manurewa"],
+    faqs: [
+      {
+        q: "Can you place a spa pool behind a Penrose house?",
+        a: "Often, yes. If the truck can park on the street or driveway, we lift the spa over the fence or roofline and lower it onto the ready pad. Send photos of the driveway and the final spot.",
+      },
+      {
+        q: "Do you deliver building materials to Penrose builders?",
+        a: "Yes. We collect from suppliers and place steel, trusses, blocks and other materials onto site where the crew needs them.",
+      },
+    ],
+  },
+  {
+    slug: "east-tamaki",
+    name: "East Tamaki",
+    region: "East Auckland",
+    intro: "Need a crane truck in East Tamaki? We move containers, machinery and building materials for homes and businesses around East Tamaki.",
+    local:
+      "East Tamaki mixes established homes with light commercial areas, so we handle residential spa and shed placements as well as container and equipment moves for local trades and businesses.",
+    access:
+      "Many sections have good driveway access, and the commercial sites have wide yards. On residential jobs the drop-off is usually back from the street, so we keep the crane reach short and lift over where a side path is tight.",
+    tip: "For commercial sites, time the lift outside the truck-traffic peaks and let us know if the yard needs a specific entry point.",
+    jobs: ["shipping-container-transport", "residential-lifting", "construction-materials-delivery"],
+    nearby: ["penrose", "flat-bush", "botany-downs"],
+    faqs: [
+      {
+        q: "Can you deliver a storage container to East Tamaki?",
+        a: "Yes. Tell us the container size, whether it's empty or loaded and where it's going, and we'll confirm it's within our lifting range.",
+      },
+      {
+        q: "Do you work for trades and small businesses in East Tamaki?",
+        a: "Yes. We move equipment, machines and materials between workshops, yards and sites around East Tamaki.",
+      },
+    ],
+  },
+  {
+    slug: "wellsford",
+    name: "Wellsford",
+    region: "East Auckland",
+    intro:
+      "HiabMan provides HIAB truck hire in Wellsford for lifestyle blocks, homes and building sites around the southern edge of East Auckland.",
+    local:
+      "Wellsford is growing fast, with new subdivisions alongside established lifestyle properties. Builders book us for materials and site containers, and homeowners place sheds, sleepouts and spa pools once the build is finished.",
+    access:
+      "New subdivisions have firm roads but tight lots, and the lifestyle blocks out towards Wainui have longer, often unsealed driveways. We check the ground before setting up and pick a firm spot for the stabilisers.",
+    tip: "On a new build, send the lot number and a map pin, since street numbers are not always in place yet.",
+    jobs: ["construction-materials-delivery", "shipping-container-transport", "shed-sleepout-relocation"],
+    nearby: ["ormiston", "silverdale", "flat-bush"],
+    faqs: [
+      {
+        q: "Can you place a container on a Wellsford lifestyle block?",
+        a: "Yes. Tell us the container size and weight and describe the driveway and ground where it's going. On soft ground we may use pads to spread the load.",
+      },
+      {
+        q: "Do you cover Wainui and the surrounds?",
+        a: "Yes. We cover Wellsford and the wider south-east growth area. Travel distance is included in the quote.",
+      },
+    ],
+  },
+  {
+    slug: "ormiston",
+    name: "Ormiston",
+    region: "East Auckland",
+    intro: "Looking for a HIAB in Ormiston? We lift and move heavy items for new builds, lifestyle blocks and homes around Ormiston.",
+    local:
+      "Ormiston is one of the region's newer growth areas, next to Ormiston Bush Reserve, with lots of new homes and lifestyle properties on the edge of town. We deliver materials to builds and place sheds, sleepouts and containers for homeowners.",
+    access:
+      "Newer lots have good road access but can be tight, and rural drop-offs have longer unsealed driveways with soft ground in winter. We plan the truck position carefully and keep the crane reach short for heavier lifts.",
+    tip: "For rural drops, mark the exact spot with a peg or cone so the operator can place the item first time.",
+    jobs: ["construction-materials-delivery", "shipping-container-transport", "shed-sleepout-relocation"],
+    nearby: ["wellsford", "silverdale", "papakura"],
+    faqs: [
+      {
+        q: "Can you move a sleepout to a new Ormiston section?",
+        a: "Yes, as long as it's within our lifting range and has a solid floor frame or lifting points. Have the base ready and send photos of both sites.",
+      },
+      {
+        q: "Do you deliver to Ormiston's new subdivisions?",
+        a: "Yes. Send the lot number and a map pin where street numbers are not in place yet, and we'll be there on time.",
+      },
+    ],
+  },
+  {
+    slug: "silverdale",
+    name: "Silverdale",
+    region: "East Auckland",
+    intro: "Need HIAB hire in Silverdale? We move containers, sheds and building materials for homes and farms around Silverdale.",
+    local:
+      "Silverdale sits on the southern edge of Auckland, close to market gardens and rural land. We handle container and shed placements, machinery moves and material deliveries for homes and small farms.",
+    access:
+      "Rural Silverdale jobs often involve gravel tracks, gates and paddocks, and the ground can be soft in winter. We choose a firm position for the stabilisers, keep the crane reach short and mark the drop-off point before we set up.",
+    tip: "Make sure gates are open and any stock is moved before the truck arrives, so the operator can go straight to the drop-off point.",
+    jobs: ["shipping-container-transport", "machinery-transport", "shed-sleepout-relocation"],
+    nearby: ["ormiston", "wellsford", "pukekohe"],
+    faqs: [
+      {
+        q: "Do you travel to farms around Silverdale?",
+        a: "Yes. We cover Silverdale and the surrounding rural area, and travel distance is included in the quote.",
+      },
+      {
+        q: "Can you move farm machinery?",
+        a: "Yes, for machinery within our lifting range. Send photos and the weight so we can plan a safe lift.",
+      },
+    ],
+  },
+  {
+    slug: "massey",
+    name: "Massey",
+    region: "West Auckland",
+    intro: "HiabMan offers HIAB truck hire in Massey for spa pools, sheds, sleepouts and building materials across the western suburbs.",
+    local:
+      "Massey has a mix of established homes on larger sections and newer developments. Sleepouts, garden buildings and spa pools are frequent jobs, alongside material deliveries for local renovations.",
+    access:
+      "Western sections often slope away from the street and can be heavily planted. Steep driveways make it hard to wheel heavy items down, so we plan where the truck parks and where the stabilisers sit, and lift over the fence where that is the safest route.",
+    tip: "After heavy rain, let us know if the lawn or driveway is soft. We can often work from the street instead of driving onto the section.",
+    jobs: ["shed-sleepout-relocation", "spa-pool-delivery", "residential-lifting"],
+    nearby: ["te-atatu", "henderson", "avondale"],
+    faqs: [
+      {
+        q: "Can you place a sleepout on a sloping Massey section?",
+        a: "Yes, as long as the base is ready and the building is within our lifting range at the reach needed. Send photos of the site and the building.",
+      },
+      {
+        q: "Do you cover the wider west, like Te Atatu and Henderson?",
+        a: "Yes. We work across the western suburbs, including Massey, Te Atatu and Henderson.",
+      },
+    ],
+  },
+  {
+    slug: "te-atatu",
+    name: "Te Atatu",
+    region: "West Auckland",
+    intro: "Need a crane truck in Te Atatu? We lift and deliver heavy items for homes and building projects in Te Atatu and the western suburbs.",
+    local:
+      "Te Atatu has seen a lot of new townhouse and apartment construction alongside older family homes. Builders use us to get materials onto tight infill sites, and homeowners book us for spa pools and garden sheds.",
+    access:
+      "Infill sites often share a driveway with several townhouses, which leaves little room to turn or set up. We deliver materials straight to the slab or scaffold and use a compact truck that fits where larger crane trucks struggle.",
+    tip: "On shared driveways, agree a time with the other households so the drive is clear of cars when the truck arrives.",
+    jobs: ["construction-materials-delivery", "spa-pool-delivery", "residential-lifting"],
+    nearby: ["massey", "henderson", "new-lynn"],
+    faqs: [
+      {
+        q: "Can you lift materials onto a Te Atatu townhouse site?",
+        a: "Yes. We regularly place materials onto tight infill sites. Tell us the site address, what needs lifting and roughly where it goes.",
+      },
+      {
+        q: "Can you work on a shared driveway?",
+        a: "Yes, as long as the driveway is clear and firm enough for the truck. Send a photo so we can check the width and turning room.",
+      },
+    ],
+  },
+  {
+    slug: "birkenhead",
+    name: "Birkenhead",
+    region: "North Shore",
+    intro: "Looking for HIAB hire in Birkenhead? We move containers, sheds and machinery for homes, lifestyle blocks and businesses around Birkenhead.",
+    local:
+      "Birkenhead and the surrounding North Head area mix established homes with lifestyle properties and small rural sections. We place sheds, sleepouts and containers and move equipment for local businesses.",
+    access:
+      "Closer to town, sections are tighter with narrow frontages, while out towards the upper North Head the ground can be soft. We check where the stabilisers will sit and may use pads to spread the load on lawns and gravel.",
+    tip: "For moves between a business and a home, tell us both addresses when you book so we can plan the route and the lift at each end.",
+    jobs: ["shipping-container-transport", "machinery-transport", "shed-sleepout-relocation"],
+    nearby: ["northcote-point", "albany", "devonport"],
+    faqs: [
+      {
+        q: "Can you move equipment between Birkenhead businesses?",
+        a: "Yes. We lift equipment onto the deck, transport it and place it at the new premises, including onto loading areas.",
+      },
+      {
+        q: "Do you deliver containers to lifestyle blocks near Birkenhead?",
+        a: "Yes. Tell us the container size and weight and where you want it, and we'll check ground conditions and access before booking.",
+      },
+    ],
+  },
+  {
+    slug: "northcote-point",
+    name: "Northcote Point",
+    region: "North Shore",
+    intro: "HiabMan provides HIAB truck hire in Northcote Point for spa pools, sheds, renovation materials and other heavy lifts.",
+    local:
+      "Northcote Point is known for its character homes on sloping coastal sections and established gardens. Renovations often mean materials need to be lifted over fences or onto decks without disturbing the garden, which is exactly the careful lift we specialise in.",
+    access:
+      "Coastal streets run along the ridge with sections dropping away behind the house, and mature trees and overhead lines are common. We plan around both before the lift, and lowering a load down the slope from the driveway is usually the safest route.",
+    tip: "Check with your neighbours about on-street parking on the day so there's a clear spot for the truck right outside the property.",
+    jobs: ["residential-lifting", "construction-materials-delivery", "spa-pool-delivery"],
+    nearby: ["birkenhead", "devonport", "albany"],
+    faqs: [
+      {
+        q: "Can you lift a spa pool down a sloping Northcote Point section?",
+        a: "Often, yes. Lowering a spa from the driveway down to a lower deck or lawn is a common job here. Send photos of the slope and the final spot and we'll confirm the lift.",
+      },
+      {
+        q: "Do you work on Northcote Point's older homes and gardens?",
+        a: "Yes. We lift and place without touching the building or digging into the garden. Any consent for the work itself is handled by your builder or designer.",
+      },
+    ],
+  },
+  {
+    slug: "parnell",
+    name: "Parnell",
+    region: "Central Auckland",
+    intro: "Need a HIAB in Parnell? We deliver and place spa pools, sheds and building materials across Parnell and the central isthmus.",
+    local:
+      "Parnell is full of established homes on tight inner-city sections, with a strong renovation market. We place garden sheds and outdoor structures, and deliver materials to renovation and rebuild projects where space is tight.",
+    access:
+      "Inner-city sections have narrow frontages, small yards and often no easy back access. We usually lift over the fence or corner of the house from the street, keep the crane reach short, and time the job to avoid the busiest parking periods.",
+    tip: "Move cars off the street and clear the drop-off area the morning of the job so the truck can set up quickly.",
+    jobs: ["residential-lifting", "construction-materials-delivery", "shed-sleepout-relocation"],
+    nearby: ["greylyn", "avondale", "new-lynn"],
+    faqs: [
+      {
+        q: "Can you place a garden shed on a tight Parnell section?",
+        a: "Often, yes. With a compact truck we can reach many inner-city yards where bigger crane trucks can't. Send a photo of the section and the drop-off spot.",
+      },
+      {
+        q: "Do you deliver materials to Parnell renovation sites?",
+        a: "Yes. We lift steel, trusses and other materials onto site where the crew needs them, and time the delivery around the build.",
+      },
+    ],
+  },
+  {
+    slug: "greylyn",
+    name: "Greylyn",
+    region: "Central Auckland",
+    intro: "Looking for a crane truck in Greylyn? We lift and move heavy items for homes and building projects in Greylyn and the central isthmus.",
+    local:
+      "Greylyn has long been a hub for light commercial work and the trades alongside established homes. We move equipment and materials for local businesses and place sheds, sleepouts and spa pools for homeowners.",
+    access:
+      "Established sections here are often flat and open, which suits heavier placements, but the drop-off point can be well back from the street. We plan the truck position to keep the crane reach short, and time commercial jobs to avoid busy yards.",
+    tip: "For commercial sites, book an early slot or a quiet time of day so there's clear space around the truck.",
+    jobs: ["residential-lifting", "machinery-transport", "construction-materials-delivery"],
+    nearby: ["parnell", "avondale", "new-lynn"],
+    faqs: [
+      {
+        q: "Do you move equipment for Greylyn businesses?",
+        a: "Yes. We lift and transport equipment, machines and materials between workshops, yards and sites around Greylyn.",
+      },
+      {
+        q: "Can you place a spa pool on a Greylyn section?",
+        a: "Yes, as long as it's within our lifting range at the reach needed. Have the pad or deck ready and level, and we'll lift the spa into position.",
+      },
+    ],
+  },
+  {
+    slug: "glenfield",
+    name: "Glenfield",
+    region: "South Auckland",
+    intro: "HiabMan offers HIAB truck hire in Glenfield for homes, lifestyle properties and building projects in South Auckland.",
+    local:
+      "Glenfield combines established suburbs with growing new developments and lifestyle properties on the south-east edge of town. We place containers, sheds and sleepouts and deliver materials to new builds.",
+    access:
+      "On lifestyle properties the driveways can be long, unsealed and soft in winter, so we pick a firm spot for the truck before driving in. Town sections are more like the wider south, with fences and tight backyards, so we plan the lift over the roofline or fence.",
+    tip: "For rural drop-offs, mark the exact spot for the container or shed with a peg or cone so the operator can place it first time.",
+    jobs: ["shipping-container-transport", "shed-sleepout-relocation", "construction-materials-delivery"],
+    nearby: ["manurewa", "papakura", "ormiston"],
+    faqs: [
+      {
+        q: "Can you deliver a container to a Glenfield lifestyle block?",
+        a: "Yes. Tell us the container size and weight and describe the driveway and ground where it's going. On soft ground we may use pads to spread the load.",
+      },
+      {
+        q: "Do you work on unsealed driveways?",
+        a: "Yes, as long as the surface is firm enough for the truck. After heavy rain, let us know so we can plan the setup.",
+      },
+    ],
+  },
 ];
 
 export const getArea = (slug: string) => areas.find((a) => a.slug === slug);
