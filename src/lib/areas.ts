@@ -700,7 +700,7 @@ export const areas: Area[] = [
       "Inner-city sections have narrow frontages, small yards and often no easy back access. We usually lift over the fence or corner of the house from the street, keep the crane reach short, and time the job to avoid the busiest parking periods.",
     tip: "Move cars off the street and clear the drop-off area the morning of the job so the truck can set up quickly.",
     jobs: ["residential-lifting", "construction-materials-delivery", "shed-sleepout-relocation"],
-    nearby: ["greylyn", "avondale", "new-lynn"],
+    nearby: ["grey-lynn", "avondale", "new-lynn"],
     faqs: [
       {
         q: "Can you place a garden shed on a tight Parnell section?",
@@ -713,12 +713,12 @@ export const areas: Area[] = [
     ],
   },
   {
-    slug: "greylyn",
-    name: "Greylyn",
+    slug: "grey-lynn",
+    name: "Grey Lynn",
     region: "Central Auckland",
-    intro: "Looking for a crane truck in Greylyn? We lift and move heavy items for homes and building projects in Greylyn and the central isthmus.",
+    intro: "Looking for a crane truck in Grey Lynn? We lift and move heavy items for homes and building projects in Grey Lynn and the central isthmus.",
     local:
-      "Greylyn has long been a hub for light commercial work and the trades alongside established homes. We move equipment and materials for local businesses and place sheds, sleepouts and spa pools for homeowners.",
+      "Grey Lynn has long been a hub for light commercial work and the trades alongside established homes. We move equipment and materials for local businesses and place sheds, sleepouts and spa pools for homeowners.",
     access:
       "Established sections here are often flat and open, which suits heavier placements, but the drop-off point can be well back from the street. We plan the truck position to keep the crane reach short, and time commercial jobs to avoid busy yards.",
     tip: "For commercial sites, book an early slot or a quiet time of day so there's clear space around the truck.",
@@ -726,11 +726,11 @@ export const areas: Area[] = [
     nearby: ["parnell", "avondale", "new-lynn"],
     faqs: [
       {
-        q: "Do you move equipment for Greylyn businesses?",
-        a: "Yes. We lift and transport equipment, machines and materials between workshops, yards and sites around Greylyn.",
+        q: "Do you move equipment for Grey Lynn businesses?",
+        a: "Yes. We lift and transport equipment, machines and materials between workshops, yards and sites around Grey Lynn.",
       },
       {
-        q: "Can you place a spa pool on a Greylyn section?",
+        q: "Can you place a spa pool on a Grey Lynn section?",
         a: "Yes, as long as it's within our lifting range at the reach needed. Have the pad or deck ready and level, and we'll lift the spa into position.",
       },
     ],

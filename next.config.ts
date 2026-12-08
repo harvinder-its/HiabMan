@@ -47,6 +47,8 @@ const nextConfig: NextConfig = {
       { source: "/hiab-truck-hire", destination: "/services/hiab-truck-hire", permanent: true },
       { source: "/service-areas", destination: "/areas", permanent: true },
       { source: "/quote", destination: "/contact", permanent: true },
+      // Spelling fix: the suburb is "Grey Lynn" (two words), URL now matches the site's hyphen convention.
+      { source: "/areas/greylyn", destination: "/areas/grey-lynn", permanent: true },
     ];
   },
 };
