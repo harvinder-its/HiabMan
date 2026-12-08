@@ -38,6 +38,11 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 - If sending fails, the form shows "Text these details / Email instead / Call" buttons pre-filled with the visitor's details, so no lead is lost.
 - Do not change the info@ mailbox password: the client uses it on their own devices.
 
+## Hack cleanup (Dec 2026)
+- The old WordPress site was hacked and Google indexed about 48K spam URLs (/?r=..., /?products/detail/..., /?pc/index_php..., /?category/..., fake shop paths like /goods, /shops, /item, /detail).
+- `src/proxy.ts` returns 410 Gone for any query on the home page except tracking params (utm_*, gclid, fbclid and similar, plus Next's _rsc), and for the main fake path families. Don't remove it. If you add a real page whose path starts with one of those words, update the matcher first.
+- GSC temporary removals (prefix) were filed on 8 Dec 2026 for the path families. Query-string spam can't be removed by prefix in GSC (it counts as the whole site), so the 410 handles it.
+
 ## Open items
 - Submit https://hiabman.co.nz/sitemap.xml in Google Search Console.
 - Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
