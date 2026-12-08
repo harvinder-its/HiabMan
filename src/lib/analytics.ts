@@ -12,9 +12,13 @@
 
 export function track(event: string, params?: Record<string, unknown>) {
   if (typeof window === "undefined") return;
-  const dl = (window as unknown as { dataLayer?: unknown[] }).dataLayer;
-  if (!dl) return;
-  dl.push({ event, ...params });
+  const w = window as unknown as { dataLayer?: unknown[] };
+  // Create dataLayer if the GTM container has not initialised it yet. The
+  // container loads with lazyOnload (after window load), so events queued
+  // here are drained by gtm.js when it arrives. Same pattern as GTM's own
+  // snippet: window.dataLayer = window.dataLayer || [].
+  if (!w.dataLayer) w.dataLayer = [];
+  w.dataLayer.push({ event, ...params });
 }
 
 type LeadEvent = {

@@ -3,19 +3,20 @@ import { gtm } from "@/lib/site";
 
 /**
  * Google Tag Manager loader.
- * The container loader is injected after first paint (afterInteractive) so it
- * never blocks the critical path. Call, text and form events are pushed to
- * dataLayer and mapped to GA4 tags inside the GTM container; because every
- * tracked event is user-initiated (a click or form submit), dataLayer queues
- * it and GTM drains the queue as soon as gtm.js loads, so no event is lost.
- * A noscript iframe goes into <body> for the JS-disabled case.
+ * The container loads on window load (lazyOnload), off the critical path and
+ * without a head preload, so gtm.js (about 185 KB) never competes with the
+ * LCP image for bandwidth. dataLayer is defined by the page before the
+ * container loads, and every tracked event is user-initiated (a click, text
+ * tap or form submit), so events queue on dataLayer and the container fires
+ * them as soon as it loads. The GA4 pageview tag still fires, just after
+ * window load. A noscript iframe goes into <body> for the JS-disabled case.
  */
 export default function GtmScript() {
   return (
     <>
       <Script
         id="gtm"
-        strategy="afterInteractive"
+        strategy="lazyOnload"
         src={`https://www.googletagmanager.com/gtm.js?id=${gtm.id}`}
       />
       <noscript dangerouslySetInnerHTML={{ __html: gtmBodyNoscriptHtml() }} />
