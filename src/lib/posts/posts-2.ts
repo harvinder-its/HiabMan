@@ -431,4 +431,133 @@ Photos of the street, driveway, drop-off area and the item itself let the operat
       },
     ],
   },
+  {
+    slug: "hiab-truck-hire-quote-guide-auckland",
+    title: "HIAB Truck Hire in Auckland: How to Get an Accurate Quote",
+    metaTitle: "HIAB Quote Guide Auckland: What to Send Before You Book",
+    metaDescription:
+      "Getting a HIAB quote in Auckland? Send photos, weight and access details up front so you get a firm price. Here is exactly what to include and why.",
+    excerpt:
+      "The faster you send the right details, the faster you get a firm HIAB quote. Here is what to include so you are not quoted twice on the day.",
+    category: "pricing-planning",
+    date: "2026-12-04",
+    keyword: "hiab quote auckland",
+    image: "/images/blog/hiab-truck-hire-quote-guide-auckland.webp",
+    imageAlt: "HiabMan HIAB crane truck parked on a residential driveway in Auckland",
+    service: "hiab-truck-hire",
+    body: `
+A HIAB quote should be a firm number, not a range. Most of the quotes that turn out wrong come from incomplete information at the start, not from the operator guessing. This guide walks through exactly what to send so you get a price you can rely on.
+
+## What a HIAB quote is based on
+
+HIAB jobs are priced on four things: travel distance, the size and weight of the load, how far the crane needs to reach, and site access. Every one of those is something you already know about, which is why a good quote request can be done in ten minutes. If you are not sure how the pricing works, start with [how HIAB hire is priced in Auckland](/blog/hiab-hire-cost-auckland).
+
+Most jobs come back as a fixed price agreed before the truck rolls out. Larger or more involved jobs can be quoted by the hour. You will be told which applies when you book, so there is no ambiguity on the day.
+
+## The five things to include in your quote request
+
+1. **Photos of the item.** A photo from each side, plus one wide shot showing where it sits, tells the operator far more than a description does.
+2. **The item's weight, or its dimensions.** If you know the weight, great. If not, send dimensions and what it is made of, and the estimate can be worked from the crane's load chart.
+3. **Pick-up and drop-off addresses.** Travel time is a real part of the price, and two addresses let it be worked out properly.
+4. **Access at both ends.** Narrow driveway, parked cars, trees, or a lift over a fence all change the job. Mention overhead power lines, soft ground and anything buried under the driveway.
+5. **Where the item is going.** The placement spot should be ready before the crane arrives, so describe it: level pad, deck, garden bed, garage.
+
+> A quote with photos and both addresses takes minutes to answer. A phone-only description usually means a follow-up call and a longer wait.
+
+## What you get back
+
+You get a price, the time window, and what you need to have ready before the truck arrives. Our [site preparation checklist](/blog/how-to-prepare-your-site-for-a-hiab-lift) covers the last part, so the lift happens in one visit. If you are comparing a HIAB against a crane or a tilt truck, read [HIAB vs crane truck vs mobile crane](/blog/hiab-vs-crane-truck-vs-mobile-crane) first so you are asking for the right machine.
+
+## Tight access and unusual sites
+
+If the job is in a narrow section, over a house or pool, or in one of the tighter Auckland streets, say so up front. We specialise in [residential and tight access lifting](/services/residential-lifting), and it changes which truck and which parking spot get used. That decision belongs in the quote, not on the day.
+
+## Getting your quote
+
+Call or text 022 033 4410, email [info@hiabman.co.nz](mailto:info@hiabman.co.nz), or use the form on our [HIAB truck hire page](/services/hiab-truck-hire). We work seven days a week and cover all of Auckland, so same day and next day bookings are often available. The more you send with your first message, the more the answer is a final number instead of a starting point.
+`,
+    faqs: [
+      {
+        q: "How accurate is a HIAB quote without the item's exact weight?",
+        a: "Send photos and dimensions instead. The operator estimates from the crane's load chart, and can confirm the weight on the day before the lift if it still feels unsure.",
+      },
+      {
+        q: "Do I get a fixed price or an hourly rate?",
+        a: "Most jobs are a fixed price agreed before work starts. Longer or more complex jobs can be quoted hourly, and you will be told which applies at booking.",
+      },
+      {
+        q: "How quickly can I get a HIAB quote in Auckland?",
+        a: "A complete request with photos and both addresses is usually answered the same working day. Urgent jobs can often be booked same day or next day.",
+      },
+    ],
+  },
+  {
+    slug: "what-is-a-sleepout-sizes-costs-consents",
+    title: "What Is a Sleepout? Sizes, Costs and Consents Explained",
+    metaTitle: "What Is a Sleepout? Sizes, Costs & Consents | HiabMan",
+    metaDescription:
+      "What is a sleepout in NZ? Typical sizes, what affects the cost, consent rules, and how a HIAB moves one into place without a full build.",
+    excerpt:
+      "Thinking about a sleepout? Here is what one is, the sizes that fit most Auckland sections, and the consent rules to check before you commit.",
+    category: "sheds-sleepouts",
+    date: "2026-12-08",
+    keyword: "what is a sleepout nz",
+    image: "/images/blog/what-is-a-sleepout-sizes-costs-consents.webp",
+    imageAlt: "HIAB crane folded behind a truck used to move a sleepout in Auckland",
+    service: "shed-sleepout-relocation",
+    body: `
+A sleepout is a small attached or standalone building used as extra bedroom space, an office or a self contained living area. In New Zealand it is one of the cheapest ways to add usable space to a section, and a lot of the value comes down to picking the right size and sorting the consent question early.
+
+## What counts as a sleepout
+
+In everyday use, a sleepout is a single storey structure between roughly 9 m² and 27 m², built as a room, a kitset or a small custom structure. It can be attached to the house, or stand alone a few metres back from it. The name comes from the bedroom use, but the same building works fine as an office, a study or a second dwelling.
+
+## Typical sizes and what they fit
+
+The size you choose should follow the space you have and the consent rules, not the other way around:
+
+| Size | Floor area | Usual use |
+|---|---|---|
+| 3 m x 3 m | 9 m² | Single bed, desk, wardrobe |
+| 3 m x 4 m | 12 m² | Queen bed plus office space |
+| 3 m x 6 m | 18 m² | Queen bed and lounge area |
+| 3 m x 9 m | 27 m² | Large bedroom or second dwelling |
+
+Anything up to 30 m² of floor area can sit within the consent exemption, which is why 3 x 9 m is the popular maximum. The exact rules, setbacks and how the 30 m² limit works are covered in [do you need consent for a sleepout in NZ](/blog/sleepout-building-consent-rules-nz).
+
+## What affects the cost
+
+The cost of a sleepout moves with four things: the size and finish level, whether it is a kitset or a fully custom build, the base and services you connect, and whether the site is easy to reach. A basic 3 x 4 m kitset is a very different budget to a 3 x 9 m attached build with a bathroom.
+
+> Get a firm number by asking a local builder for your size, and ask a HIAB company for the move separately. Adding the two gives you the true all in figure, because the lift is a small but real part of most sleepout projects.
+
+Moving the sleepout itself is a short job. A HIAB can place a finished structure over a fence, a roof or a steep garden straight onto its pad, which is why [relocating an existing sleepout](/blog/how-to-move-a-sleepout) is often far cheaper than building a new one.
+
+## Buying an existing one instead of building
+
+If the plan is to buy a sleepout or cabin and move it to your site, you get to use someone else's construction as the base. The questions become: is the structure sound, what are its dimensions, and can it reach your pad? Those are the same three questions a HIAB operator needs answered to quote the move, and they line up with our [shed and sleepout relocation service](/services/shed-sleepout-relocation).
+
+## Planning the move early
+
+Measure the access lane, check the final position is level and clear, and work out how the crane reaches around the house or over the fence. A complete picture in advance keeps the move to one visit and avoids surprises. Our [site preparation checklist](/blog/how-to-prepare-your-site-for-a-hiab-lift) works for buildings too, not just loose items.
+
+## Getting a number for your project
+
+For pricing and availability, call or text 022 033 4410 with photos of the structure and the site. We cover all of Auckland and work seven days a week, so most sleepout moves are booked within a few days.
+`,
+    faqs: [
+      {
+        q: "What size is a typical sleepout in New Zealand?",
+        a: "Most are between 9 m² and 27 m². The 30 m² consent exemption is the upper limit people plan around, which makes 3 m x 9 m the largest common size.",
+      },
+      {
+        q: "Can a sleepout be moved to a different site?",
+        a: "Yes. A HIAB can lift a finished sleepout and place it on a new pad, often over a fence or roof. The structure just needs to be structurally sound for the lift.",
+      },
+      {
+        q: "Is a sleepout cheaper than extending the house?",
+        a: "Usually, because it is a small structure built by a specialist kitset builder rather than a full house extension. The lift is a small part of the total, and moving a used sleepout can cut it further.",
+      },
+    ],
+  },
 ];
