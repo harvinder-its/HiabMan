@@ -26,6 +26,17 @@ const metaFor = (name: string) => ({
   description: `HIAB truck hire in ${name}, Auckland. Spa pools, sheds, containers, steel and machinery lifted and placed by a certified operator. Free quote.`,
 });
 
+// The truck photos available until real job photography lands. Area pages
+// rotate through these so no two pages are pixel-identical (a thin/doorway
+// signal the Dec audit flagged). Picked by position in the areas list, so
+// the mapping is stable across static builds.
+const TRUCK_IMAGES = [
+  { src: "/images/hiab-truck-hire-auckland-hero.webp" },
+  { src: "/images/hiab-crane-truck-rear-view-auckland.webp" },
+  { src: "/images/hiab-truck-flat-deck-auckland.webp" },
+  { src: "/images/fassi-hiab-crane-truck-auckland.webp" },
+] as const;
+
 export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const a = getArea(slug);
@@ -48,13 +59,17 @@ export default async function AreaPage({ params }: Props) {
   const hiab = getService("hiab-truck-hire")!;
   const guides = [...new Map(a.jobs.flatMap((j) => postsForService(j).slice(0, 1)).map((p) => [p.slug, p])).values()];
 
-  const faqs = [
-    ...a.faqs,
-    {
-      q: `How much does HIAB hire cost ${loc}?`,
-      a: `It depends on the distance, the size and weight of the load, crane reach and access at your ${a.name} property. We give an upfront quote before any work starts.`,
-    },
-  ];
+  // Rotate the truck photos so no two suburb pages are pixel-identical. Picked
+  // by position in the areas list, which is stable across static builds.
+  const idx = areas.findIndex((x) => x.slug === a.slug);
+  const hero = TRUCK_IMAGES[idx % TRUCK_IMAGES.length];
+  const side = TRUCK_IMAGES[(idx + 1) % TRUCK_IMAGES.length];
+
+  // The suburb-specific FAQs in areas.ts are unique per page. The generic
+  // "how much does it cost" answer was repeated word-for-word across all 31
+  // pages (a thin-duplicate signal), so it lives on the FAQ page and the
+  // pricing guide instead, not on every suburb page.
+  const faqs = a.faqs;
 
   return (
     <>
@@ -70,7 +85,7 @@ export default async function AreaPage({ params }: Props) {
         title={`HIAB Truck Hire ${loc}`}
         intro={a.intro}
         image={{
-          src: "/images/hiab-truck-hire-auckland-hero.webp",
+          src: hero.src,
           alt: `HiabMan HIAB crane truck available for hire in ${a.name}, Auckland`,
         }}
         crumbs={[
@@ -153,7 +168,7 @@ export default async function AreaPage({ params }: Props) {
             </div>
             <div className="side-image">
               <Image
-                src="/images/fassi-hiab-crane-truck-auckland.webp"
+                src={side.src}
                 alt={`HIAB crane for lifting jobs in ${a.name}`}
                 fill
                 sizes="320px"
