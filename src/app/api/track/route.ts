@@ -36,6 +36,7 @@ export async function POST(request: Request) {
   const row = {
     event,
     page: clean(body.page, 200),
+    source: clean(body.source, 80),
     label: clean(body.label, 120),
     name: clean(body.name, 120),
     phone: clean(body.phone, 40),
