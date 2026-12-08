@@ -46,7 +46,7 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 ## Open items
 - Submit https://hiabman.co.nz/sitemap.xml in Google Search Console.
 - Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
-- Map the dataLayer events (call_click, text_click, email_click, form_submit) to GA4 tags in the GTM container GTM-WGP7RRTX. Container loader and event firing are done in code (`src/components/GtmScript.tsx`, `src/components/TrackCta.tsx`, `src/lib/analytics.ts`); only the GA4 destination setup in GTM is left.
+- Map the dataLayer events (call_click, text_click, email_click, form_submit) to GA4 tags in the GTM container GTM-WGP7RRTX. Container loader and event firing are done in code (`src/components/GtmScript.tsx`, `src/components/TrackCta.tsx`, `src/lib/analytics.ts`); only the GA4 destination setup in GTM is left. Setup guide: `docs/gtm-ga4-setup.md`.
 
 ## Lead tracking (Google Sheet)
 - `/api/track` (src/app/api/track/route.ts) receives lead actions from `recordLead()` in `src/lib/analytics.ts` and appends them to the shared "HiabMan Leads" Google Sheet via `LEADS_WEBHOOK_URL` (a Google Apps Script Web App). Setup: `docs/leads-sheet-setup.md`.
