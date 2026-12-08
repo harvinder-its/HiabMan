@@ -45,7 +45,8 @@ Client: HiabMan, owner-operated HIAB truck hire in Auckland, NZ. Built and maint
 
 ## Open items
 - Submit https://hiabman.co.nz/sitemap.xml in Google Search Console.
-- Real job photos, operator name and certification, crane capacity and pricing still to come from the client.
+- E-E-A-T details (operator name/certification, crane capacity, pricing, real job photos) will NOT come from the client (decision, 8 Dec 2026). The optional template in `src/lib/credentials.ts` is in place but deliberately left empty, so the About page and the blog author keep showing the brand. Fill it in only if that decision ever changes; do not re-flag it as missing work.
+- The "templated suburb pages" note from the Dec 2026 audit is handled for now by rotating the four truck photos across area pages and dropping the repeated cost FAQ (`src/app/areas/[slug]/page.tsx`). Real per-suburb job photos would be a later upgrade, blocked on the client photos above.
 - Map the dataLayer events (call_click, text_click, email_click, form_submit) to GA4 tags in the GTM container GTM-WGP7RRTX. Container loader and event firing are done in code (`src/components/GtmScript.tsx`, `src/components/TrackCta.tsx`, `src/lib/analytics.ts`); only the GA4 destination setup in GTM is left. Setup guide: `docs/gtm-ga4-setup.md`.
 
 ## Lead tracking (Google Sheet)
