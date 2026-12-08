@@ -31,7 +31,37 @@ type LeadEvent = {
   jobType?: string;
   location?: string;
   details?: string;
+  source?: string;
 };
+
+/**
+ * Where the visitor came from, for the leads sheet. An explicit
+ * utm_source wins (vehicle, flyer, event links), then the referrer:
+ * Google search, Google Maps, Instagram and Facebook, or the referring
+ * host. A visitor who typed the URL or opened a bookmark is "direct".
+ */
+function leadSource(): string {
+  if (typeof window === "undefined") return "";
+  const utm = new URLSearchParams(window.location.search).get("utm_source");
+  if (utm) return utm.slice(0, 60);
+  const ref = document.referrer;
+  if (!ref) return "direct";
+  try {
+    const host = new URL(ref).hostname;
+    const isGoogle =
+      host.endsWith("google.com") ||
+      host.endsWith("google.co.nz") ||
+      host.endsWith("share.google");
+    if (isGoogle) {
+      return ref.includes("/maps") || host.startsWith("maps.") ? "google maps" : "google";
+    }
+    if (host.endsWith("instagram.com")) return "instagram";
+    if (host.endsWith("facebook.com") || host.endsWith("fb.com")) return "facebook";
+    return host.slice(0, 60);
+  } catch {
+    return "direct";
+  }
+}
 
 /**
  * Silently log a lead action to /api/track (server appends it to the leads
@@ -40,7 +70,11 @@ type LeadEvent = {
  */
 export function recordLead(lead: LeadEvent) {
   if (typeof window === "undefined") return;
-  const body = JSON.stringify({ ...lead, page: lead.page ?? window.location.pathname });
+  const body = JSON.stringify({
+    ...lead,
+    page: lead.page ?? window.location.pathname,
+    source: lead.source ?? leadSource(),
+  });
   const send = () =>
     fetch("/api/track", {
       method: "POST",

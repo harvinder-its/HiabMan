@@ -13,7 +13,7 @@ export const site = {
   googleProfile: "https://www.google.com/maps?cid=8395208797254809960",
   reviewLink: "https://search.google.com/local/writereview?placeid=ChIJLeBS-nkGU6YRaHmb3-vFgXQ",
   mapEmbed:
-    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d408338.26448700356!2d174.39694351854973!3d-36.91085258326384!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6530679fa52e02d%3A0x7481c5ebdf9b7968!2sHiabMan%20Auckland!5e0!3m2!1sen!2snz!4v1779393662192!5m2!1sen!2snz",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d408332.88768159744!2d174.7265725!3d-36.911857!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xa6530679fa52e02d%3A0x7481c5ebdf9b7968!2sHiab%20Man%20Auckland%20-%20HIAB%20Truck%20Hire!5e0!3m2!1sen!2snz!4v1796724311261!5m2!1sen!2snz",
 };
 
 // Google Tag Manager container. Call, text and form events are pushed to dataLayer

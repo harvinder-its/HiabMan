@@ -23,14 +23,22 @@ function doPost(e) {
   if (!e || !e.postData) return;
   var sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
   var b = JSON.parse(e.postData.contents);
-  var headers = ["Time (NZT)", "Event", "Page", "CTA", "Name", "Phone", "Email", "Job type", "Suburb", "Details"];
+  // If the sheet predates the Source column, insert it so every row lines up.
   if (sheet.getLastRow() === 0) {
+    var headers = ["Time (NZT)", "Event", "Page", "Source", "CTA", "Name", "Phone", "Email", "Job type", "Suburb", "Details"];
     sheet.appendRow(headers);
+  } else {
+    var first = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getDisplayValues()[0];
+    if (first.indexOf("Source") === -1) {
+      sheet.insertColumn(4);
+      sheet.getRange(1, 4).setValue("Source");
+    }
   }
   sheet.appendRow([
     new Date().toLocaleString("en-NZ", { timeZone: "Pacific/Auckland" }),
     b.event || "",
     b.page || "",
+    b.source || "",
     b.label || "",
     b.name || "",
     b.phone || "",
@@ -93,5 +101,14 @@ After deploying, two checks:
 | `text_click` | Visitor tapped a Text button |
 | `form_submit` | Quote form submitted successfully (name, phone, email, job, suburb, details, page) |
 | `form_fallback` | Form failed, visitor handed a pre-filled text/email (same fields, so no lead is lost) |
+
+The `Source` column says where the lead came from. The site works it out from the
+referrer and any `utm_source` parameter: `google` (search), `google maps`
+(the GBP knowledge panel link), `instagram`, `facebook`, `direct` (typed or
+bookmark), or the referring host. Offline channels are just UTM links the
+client appends to the site URL, e.g. on a vehicle decal or flyer:
+`https://hiabman.co.nz/?utm_source=vehicle` shows up as `vehicle`. The 410
+handler already lets `utm_*` through on the home page, so those links work
+with no code change.
 
 The sheet is live: rows land as they happen. To work offline, File > Download > .xlsx.
